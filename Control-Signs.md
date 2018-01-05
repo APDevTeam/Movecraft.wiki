@@ -47,11 +47,6 @@ Descend: OFF
 Ascend and Descend signs will move a craft vertically by the increment `cruiseSkipBlocks`. However, if a value of `vertCruiseSkipBlocks` is provided in the .craft file, the craft will move by that value instead.
 
 
-### Move:
-`
-
-`
-
 ### Relative Move:
 `
 Rmove:
