@@ -314,3 +314,13 @@ staticWaterLevel: 0
 # This can be used, among other things, to make torpedoes that can be dropped from aircraft and run underwater.
 useGravity: false 
 ```
+### Permissions
+
+Movecraft uses the following permissions:
+```yaml
+movecraft.<craft name>.pilot
+movecraft.<craft name>.move
+movecraft.<craft name>.rotate
+```
+
+For example, if you have a craft named "Airship", you would need movecraft.Airship.pilot, movecraft.Airship.move, and movecraft.Airship.rotate in order to completely use it.
