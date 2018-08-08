@@ -1,32 +1,32 @@
 # Getting Started
-[[Example-Config]]
+[[Example Config]]
 
-[[Example-Craft-File]]
+[[Example Craft File]]
 
-[[Example-Siege-Config]]
+[[Example Siege Config]]
 
-[[Example-Assault-Config]]
+[[Example Assault Config]]
 # Features
-[[Repair-States]]
+[[Repair States]]
 
-[[Pass-Through-Blocks]]
+[[Pass Through Blocks]]
 
 [[Assault]]
 
 [[Siege]]
 
 # Signs
-[[Control-Signs]]
+[[Control Signs]]
 
-[[Information-Signs]]
+[[Information Signs]]
 # Files
 [[Config]]
 
-[[Type-File]]
+[[Type File]]
 
-[[Siege-File]]
+[[Siege File]]
 
-[[Assault-File]]
+[[Assault File]]
 # API
 
 [[Documentation]]
