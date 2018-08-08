@@ -5,7 +5,6 @@
 3. [Basic Example](#basic-example)
 4. [Advanced Configuration](#advanced-options)
 5. [Permissions](#permissions)
-6. [Download Pre-made .craft files](#download-pre-made-craft-files)
 
 ### Overview
 Movecraft requires .craft file templates to function, None are included in the initial download, as to not conflict/overwrite existing .craft files during an update. You will need to create or use the examples below to get started.
