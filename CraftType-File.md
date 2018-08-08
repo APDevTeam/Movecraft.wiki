@@ -1,0 +1,69 @@
+The CRAFT-files are files that define a craft type. the format is .craft and are located in types folder on Movecraft.
+
+# Mandatory flags
+| Key  | Variable Type | Description |
+| ------------- | ------------- | ------------- |
+| name  | String | Defines the name of the craft |
+| maxSize  | Integer  | Determines the maximum size of the craft |
+| minSize | Integer | Determines the minimum size of the |
+| allowedBlocks | Block ID List | Determines the blocks that are allowed on the craft |
+| speed | Double | Determines the speed of the craft |
+
+
+# Optional flags
+| Key  | Variable Type | Default | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| allowAADirectorSign| Boolean | true | Determines if the craft can utilize the anti aircraft director feature |
+| allowCannonDirectorSign| Boolean | true | Determines if the craft can utilize the cannon director feature |
+| allowHorizontalMovement| Boolean | true | Determines if the craft can move on the horizontal axis |
+| allowRemoteSign | Boolean | true | Determines if the craft can utilize the remote sign feature |
+| allowVerticalMovement | Boolean | true | Determines if the craft can move on the vertical axis |
+| allowVerticalTakeoffAndLanding| Boolean | true | Determines if the craft can ascend immediately rather than needing to move horizontally before take off (similar to a plane on a runway) |
+| blockedByWater | Boolean | true | **Deprecated, use phase blocks instead.** Determines if the craft is blocked by water |
+| canCruise | Boolean | false | Determines if the craft can cruise |
+| canDirectControl | Boolean | true | Determines if the craft can use the direct control mode for piloting |
+| canFly | Boolean | true | **Deprecated, use phase blocks instead.** Determines if the craft is blocked by water |
+| canHover | Boolean | false | **Not implemented.** If true, the craft functions similair to a hovercraft, floating above ground instead of flying |
+| canHoverOverWater | Boolean | true | **Not Implemented.** Determines if hovering craft can treat water as a surface to hover over |
+| canStaticMove | Boolean | false |  |
+| canTeleport | Boolean | false | Determines if the craft can use the teleport sign feature |
+| chestPenalty | Boolean | 0.0 | Determines the penalty per chest for dynamic speed enabled craft |
+| collisionExplosion | Float | 0.0 | If non-zero, causes an explosion when the craft collides with a solid object |
+| cruiseOnPilot | Boolean | false | Determines if the craft should immediately begin cruising while piloting |
+| cruiseOnPilotVertMove | Integer | 0 |  | 
+| cruiseSkipBlocks | Integer | 0 | Determines how many blocks to "jump" while cruising. Increasing this in conjunction with decreasing cruiseSpeed may improve performance |
+| cruiseSpeed | Double |  | Overrides the default speed of the craft while cruising |
+| detectionMultiplier | Double | Modifies the base value for detection with contacts |
+| dynamicFlyBlock | Integer | 0 | |
+| dynamicFlyBlockSpeedFactor | Double | 0.0 | |
+| dynamicLagSpeedFactor | Double | 0.0 |  |
+| explodeOnCraft | Float | 0.0 | If non-zero, causes an explosion when the craft collides with a solid object while sinking |
+| flyblocks | Block ID List with percentile | None | Determines blocks required in a certain percentile range to pilot the craft |
+| focusedExplosion | Boolean | false | Determines if an explosion based craft should have explosions occur distributed throughout the craft or only at the point of contact |
+| forbiddenBlocks | Block ID List | None | Determines the blocks that are forbidden on the craft |
+| forbiddenSignStrings| String List | None | Determines strings that cannot be on the crafts signs |
+| fuelBurnRate | Double | 0.0 | Determines the rate at which fuel is consumed while flying |
+| halfSpeedUnderwater | Boolean | false | **Deprecated** Determines if the craft should move at half the speed while submerged in water |
+| harvestBlocks | Block ID List | None | Determines blocks that can be consumed by harvest blades |
+| harvesterBladeBlocks | Block ID List | None | Determines blocks that act as harvest blades |
+| hoverLimit | Integer | 0 | Determines the distance of the ground a hover craft is allowed to travel |
+| keepMovingOnSink | Boolean | false | Determines if a craft should maintain its previous velocity when it begins to sink |
+| maxHeightAboveGround | Integer | -1 | If greater than or equal to 0, determines the maximum height the craft can go vertically above a solid block |
+| maxHeightLimit | Integer | 254 | Determines the the upper boundary on the y-axis for the craft *Values should be valid y-positions*|
+| minHeightLimit | Integer | 0| Determines the the lower boundary on the y-axis for the craft *Values should be valid y-positions*|
+| moveEntities | Boolean | true | Determines if the craft should move entities with it |
+| overallSinkPercent | Decimal | 0.0 | |
+| onlyMovePlayers | Boolean | true | Determines if the craft should only move players |
+| passthroughBlocks | Block ID List | Determines blocks that the craft can pass through while flying |
+| requireWaterContact | Boolean | false | Determines if the craft requires contact with the water to pilot. **Does not enforce water contact while moving** |
+| rotateAtMidpoint | Boolean | false | Determines if the craft should rotate at its midpoint or the point at which the rotation request originated from |
+| sinkPercent | Double | 0.0 | Determines required flyblock damage to sink a craft. *Values must range between 0.0 and 100.0*|
+| sinkTickRate | Int | 0 | Determines the amount of ticks before each movement while the craft is sinking |
+| sinkSpeed | Double | 0 | **Deprecated, use sinkTickRate instead.** Determines the speed at which the craft sinks |
+| smokeOnSink | Integer | 0 | |
+| staticWaterLevel | Integer | 0 | If nonzero, uses a static water level for detecting submersion rather than dynamically detecting it |
+| tryNudge | Boolean | false | |
+| underwaterDetectionMultiplier | Double | | If set, overrides the default detection multiplier when underwater |
+| useGravity | Boolean | false | **Not implemented.** Determines if a craft should be pulled down by gravity |
+| vertCruiseSkipBlocks | Integer | | If set, overrides the default cruise skip blocks while cruising vertically |
+
