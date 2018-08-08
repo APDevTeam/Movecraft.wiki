@@ -1,3 +1,9 @@
+# General
+[[Home]]
+
+[[Frequently Asked Questions]]
+
+[[Permissions]]
 # Getting Started
 [[Example Config]]
 
