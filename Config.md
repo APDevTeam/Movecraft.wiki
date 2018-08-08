@@ -1,0 +1,22 @@
+| Key | Type | Default | Description |
+| --- | ---- | ------- | ----------- |
+| AllowCrewSigns | Boolean | true | Determines if players can utilize the crew sign feature |
+| DisableShadowBlocks | Integer List | None | |
+| DisableSpillProtection | Boolean | false | Determines if Movecraft should automatically attempt to prevent flowing water from spilling off of moving crafts |
+| DurabilityOverride | BlockID : Int List | None | Overrides the default durability of a block for explosion prevention |
+| FadeWrecksAfter | Int | 0 | **Not Implemented.** Determines how long to wait before de-spawning sunken ships |
+| FireballLifespan | Int | 6 | |
+| FireballPenetration | Boolean | true | |
+| IsPaper | Boolean | | Determines if the server Movecraft is running on is paper. This is normally automatically detected |
+| Locale | String | en | Determines the language for Movecraft to use in text displays. Valid values include en, cz, and nl |
+| ManOverBoardTimeout | Int | 30 | Determines the time it takes for a craft to automatically release after the pilot leaves its vicinity |
+| PilotTool | Int | 280 | Determines the item ID for the pilot tool |
+| ProtectPilotedCrafts | Boolean | false | Determines if players should be able to mine blocks on piloted crafts |
+| RestrictSiBsToRegions | Boolean | false | **Deprecated**|
+| RequireCreatePerm | Boolean | false | **Deprecated** |
+| SetHomeToCrewSign | Boolean | true | If essentials is loaded, determines if the players home bed should be set to their crew sign |
+| SilhouetteBlockCount | Int | 20 | |
+| SilhouetteViewDistance | Int | 200 | Determines the maximum distance at which craft silhouettes are displayed to players |
+| SinkCheckTicks | Double | 100.0 | Determines the amount of time between checks to determine if a craft is sinking |
+| TNTContactExplosives | Boolean | true | Determines if primed tnt should immediately explode when it comes into contact with a ship at a significant velocity |
+| TracerRateTicks | Double | 5.0 | Determines the amount of time between spawning a tracers while primed tnt is moving |
