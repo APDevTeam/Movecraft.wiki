@@ -3,14 +3,16 @@ Welcome to the Movecraft wiki!
 This is the Wiki for the Movecraft plugin. As the name suggests, you build a craft composed of Minecraft blocks and move them.
 
 ### Credits
-- [cccm5](https://github.com/cccm5) Current Lead Developer/Ticket Manager
-- [Loraxe42 (msummers123)](https://github.com/msummers123) Previous Author/Lead Developer/Tester/Ticket Manager
-- [AJCStriker](https://github.com/AJCStriker) Previous Manager/Author/Maintainer
-- [TylerS1066](http://github.com/tylers1066) Tester - Airship Pirates Owner
-- [GodsDead (MediaSmoke)](https://github.com/MediaSmoke) Tester/Documenter - [PirateCraft Owner](http://www.piratemc.com)
-- VariousArtist Tester/Ticket Manager/Documenter
-- TBMC General Contributions
-- [mwkaicz](https://github.com/mwkaicz) Ticket Manager
+- **[cccm5](https://github.com/cccm5)** Current Lead Developer/Ticket Manager
+- **[Pulverizer](https://github.com/pulverizer)** Various feature additions
+- **TheDigitalDev** Scuttle command
+- **[Loraxe42 (msummers123)](https://github.com/msummers123)** Previous Author/Lead Developer/Tester/Ticket Manager
+- **[AJCStriker](https://github.com/AJCStriker)** Previous Manager/Author/Maintainer
+- **[TylerS1066](http://github.com/tylers1066)** Tester - Airship Pirates Owner
+- **[GodsDead (MediaSmoke)](https://github.com/MediaSmoke)** Tester/Documenter - [PirateCraft Owner](http://www.piratemc.com)
+- **VariousArtist** Previous Tester/Ticket Manager/Documenter
+- **TBMC** General Contributions
+- **[mwkaicz](https://github.com/mwkaicz)** Previous Ticket Manager
 
 ### History
 Movecraft was first created by Yogoda for hMod, Movecraft 3 was the first complete recode by AJCStriker, while 4-6 where by Loraxe42. Movecraft 7 is by cccm5, and is an almost complete rewrite of internal systems.
