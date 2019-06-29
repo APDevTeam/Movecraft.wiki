@@ -9,7 +9,7 @@ This is the Wiki for the Movecraft plugin. As the name suggests, you build a cra
 - **[Loraxe42 (msummers123)](https://github.com/msummers123)** Previous Author/Lead Developer/Tester/Ticket Manager
 - **[AJCStriker](https://github.com/AJCStriker)** Previous Manager/Author/Maintainer
 - **[TylerS1066](http://github.com/tylers1066)** Tester - Airship Pirates Owner
-- **[FrozenBeard](https://github.com/GodsDead)** Tester/Documenter - [PirateCraft Owner](http://www.piratemc.com)
+- **[FrozenBeard](https://github.com/FrozenBeard)** Tester/Documenter - [PirateCraft Owner](http://www.piratemc.com)
 - **[C_Corp2002](https://github.com/ccorp2002)** Documentor - [ColossalCombat Owner](https://www.planetminecraft.com/server/colossal-combat-4-0-1-9-x-1-13-x/)
 - **VariousArtist** Previous Tester/Ticket Manager/Documenter
 - **TBMC** General Contributions
