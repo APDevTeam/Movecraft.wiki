@@ -16,4 +16,4 @@ This is the Wiki for the Movecraft plugin. As the name suggests, you build a cra
 - **[mwkaicz](https://github.com/mwkaicz)** Previous Ticket Manager
 
 ### History
-Movecraft was first created by Yogoda for hMod, Movecraft 3 was the first complete recode by AJCStriker, while 4-6 where by Loraxe42. Movecraft 7 is by cccm5, and is an almost complete rewrite of internal systems.
+Movecraft was first created by Yogoda for hMod, Movecraft 3 was the first complete recode by AJCStriker, while 4-6 were by Loraxe42. Movecraft 7 is by cccm5, and is an almost complete rewrite of internal systems.
