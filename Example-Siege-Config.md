@@ -39,6 +39,7 @@ sieges:
 
 # This is earned Per-Day (IRL)
               DailyIncome: <some number of vault-money>
+
 # The days on which the siege can be started, as numbers (1 is Sunday)
               DaysOfTheWeek:
               - 1
