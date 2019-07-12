@@ -54,3 +54,18 @@ Rmove:
 `
 
 The second line will specify the movement in the format X,Y,Z where X is the number of blocks to move left (negative) or right (positive), Y is the number of blocks to move down (negative) or up (positive), and Z is the number of blocks to move backwards (negative) or forwards (positive), For example, specifying 1,-2,3 would move the craft 1 block to the left, 2 blocks down, and 3 blocks forwards. The direction of the move is interpreted from the sign's orientation. This sign must be placed on the side of a block. To prevent abuse, this is typically limited by the maxStaticMove setting in the .craft file. Also this sign will not function unless canStaticMove is set to true in the .craft file. Using these signs it is possible to make a craft that can be controlled with no pilot tool. 
+
+## Director Signs
+### Anti-Air Director:
+`
+AA Director
+`
+
+This sign allows for control of a ship's fireguns (AA) by redirecting dispensed firecharges in the direction the player is looking provided they have a pilot tool in hand and their craft type has `allowAADirectorSign` set to `true`. To begin directing, a player must right-click the sign, which will assign them as the AA Director of the craft that the sign is on.
+
+### Cannon Director:
+`
+Cannon Director
+`
+
+This sign allows for control of a ship's TNT Cannons by redirecting dispensed TNT in the direction the player is looking provided they have a pilot tool in hand and their craft type has `allowCannonDirectorSign` set to `true`. To begin directing, a player must right-click the sign, which will assign them as the Cannon Director of the craft that the sign is on.
