@@ -16,14 +16,14 @@ sieges:
       '<Region-Config ID>':
 
 # The actual World Guard Region name/ID, that people fight in.
-              SiegeRegion: '<worldgurd region name>'
+              SiegeRegion: '<worldguard region name>'
 
 # The actual world Guard Region name/ID, which is gained from the siege.
 
-              RegionToControl: '<worldgurd region name>'
+              RegionToControl: '<worldguard region name>'
         
 # The PILOTED crafts in the region required to win.
-# Unpiloted vehicles wont count towards a victory/region control.
+# Unpiloted vehicles do not count towards a victory/region control.
 
               CraftsToWin:
 
@@ -37,9 +37,13 @@ sieges:
 # This means, that per region captured, the 'CostToSiege' value is doubled for this particular region, per region owned/controlled
               DoubleCostPerOwnedSiegeRegion: <true/false>
 
-# This is earned Per-Day (Ingame or IRL; I, cannot remember...)
+# This is earned Per-Day (IRL)
               DailyIncome: <some number of vault-money>
-
+# The days on which the siege can be started, as numbers (1 is Sunday)
+              DaysOfTheWeek:
+              - 1
+              - 2
+              - 3
 # These times are in seconds
 # 0 seconds = 0 hour(s);
 # 3600 seconds = 1 hour(s);
