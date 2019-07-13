@@ -12,9 +12,11 @@
 - [[Pass Through Blocks]]
 - [[Assault]]
 - [[Siege]]
+- [[Directors]]
 # Signs
 - [[Control Signs]]
 - [[Information Signs]]
+- [[Remote Signs]]
 # Files
 - [[Config]]
 - [[Type File]]
