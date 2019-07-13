@@ -1,0 +1,4 @@
+Remote signs are a feature in Movecraft that allow signs on a craft to be controlled at a distance. To create a remote sign, first ensure that there is some text on the second line of the sign you want to control. Next, place a sign on your craft with the heading `Remote Sign` and the text of the second line of the sign you want to control on the second line of the remote sign. Finally, pilot a craft, and right or left clicking the remote sign will cause the game to behave as if you had right or left clicked the sign it was bound to. This applies to all signs, including ones from other plugins.
+
+### Restrictions
+Remote signs have a few restrictions about when they can be used. Remote Signs cannot be used to target other remote signs, signs with no text on their second line, or other signs designated as forbidden in the config. Additionally, some crafts may not use remote signs, or may limit the amount of corresponding signs per remote sign.
