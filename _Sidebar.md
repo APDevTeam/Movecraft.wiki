@@ -13,11 +13,11 @@
 - [[Assault]]
 - [[Siege]]
 - [[Directors]]
-- [[Name]]
 # Signs
 - [[Control Signs]]
 - [[Information Signs]]
 - [[Remote Signs]]
+- [[Name Signs]]
 # Files
 - [[Config]]
 - [[Type File]]
