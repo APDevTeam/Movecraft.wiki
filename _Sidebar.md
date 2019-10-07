@@ -11,6 +11,7 @@
 - [[Repair States]]
 - [[Pass Through Blocks]]
 - [[Assault]]
+- [[Fuel Types]]
 - [[Siege]]
 - [[Directors]]
 # Signs
