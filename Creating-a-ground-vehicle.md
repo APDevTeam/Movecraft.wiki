@@ -13,4 +13,5 @@ passthroughBlocks:
    - LONG_GRASS
    - DOUBLE_PLANT
    - RED_ROSE
-   - YELLOW_FLOWER```
+   - YELLOW_FLOWER
+```
