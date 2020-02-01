@@ -2,7 +2,7 @@ A ground vehicle is a vehicle that moves on the ground
 
 In addition to the mandatory craft flags, the following flags must be used to make a working ground vehicle
 
-```
+```yaml
 useGravity: true
 forbiddenHoverOverBlocks:
    - STATIONARY_WATER
