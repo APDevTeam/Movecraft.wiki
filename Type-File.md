@@ -37,7 +37,7 @@ The CRAFT-files are files that define a craft type. the format is .craft and are
 | dynamicFlyBlock | Integer | 0 | |
 | dynamicFlyBlockSpeedFactor | Double | 0.0 | |
 | dynamicLagSpeedFactor | Double | 0.0 |  |
-| explodeOnCraft | Float | 0.0 | If non-zero, causes an explosion when the craft collides with a solid object while sinking |
+| explodeOnCraft | Float | 0.0 | **Not Implemented.** If non-zero, causes an explosion when the craft collides with a solid object while sinking |
 | flyblocks | Block ID List with percentile | None | Determines blocks required in a certain percentile range to pilot the craft |
 | focusedExplosion | Boolean | false | Determines if an explosion based craft should have explosions occur distributed throughout the craft or only at the point of contact |
 | forbiddenBlocks | Block ID List | None | Determines the blocks that are forbidden on the craft |
