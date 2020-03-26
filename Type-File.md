@@ -24,7 +24,7 @@ The CRAFT-files are files that define a craft type. the format is .craft and are
 | canDirectControl | Boolean | true | Determines if the craft can use the direct control mode for piloting |
 | canFly | Boolean | true | **Deprecated, use phase blocks instead.** Determines if the craft is blocked by water |
 | canHover | Boolean | false | **Not implemented.** If true, the craft functions similair to a hovercraft, floating above ground instead of flying |
-| canHoverOverWater | Boolean | true | **Not Implemented.** Determines if hovering craft can treat water as a surface to hover over |
+| canHoverOverWater | Boolean | true | **Deprecated. Use forbiddenHoverOverBlocks instead** Determines if hovering craft can treat water as a surface to hover over |
 | canStaticMove | Boolean | false |  |
 | canTeleport | Boolean | false | Determines if the craft can use the teleport sign feature |
 | chestPenalty | Boolean | 0.0 | Determines the penalty per chest for dynamic speed enabled craft |
@@ -41,7 +41,7 @@ The CRAFT-files are files that define a craft type. the format is .craft and are
 | flyblocks | Block ID List with percentile | None | Determines blocks required in a certain percentile range to pilot the craft |
 | focusedExplosion | Boolean | false | Determines if an explosion based craft should have explosions occur distributed throughout the craft or only at the point of contact |
 | forbiddenBlocks | Block ID List | None | Determines the blocks that are forbidden on the craft |
-| forbiddenHoverOverBlocks | Block ID list | None | Determines the block a craft cannot move across |
+| forbiddenHoverOverBlocks | Block ID list | None | Determines the blocks a craft cannot hover over |
 | forbiddenSignStrings| String List | None | Determines strings that cannot be on the crafts signs |
 | fuelBurnRate | Double | 0.0 | Determines the rate at which fuel is consumed while flying |
 | halfSpeedUnderwater | Boolean | false | **Deprecated** Determines if the craft should move at half the speed while submerged in water |
