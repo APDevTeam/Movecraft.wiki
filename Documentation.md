@@ -7,7 +7,7 @@ Currently, there is no Maven repository available for Movecraft, meaning that th
 # Events
 
 | Event | Description | Cancellable |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 | CraftEvent | Base event for all craft-related events | No, but some events extending from this are |
 | CraftCollisionEvent | Called when a craft collides with a solid block | No |
 | CraftDetectEvent | Called when a craft is detected | Yes |
