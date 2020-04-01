@@ -4,7 +4,7 @@ This is the Wiki for the Movecraft plugin. As the name suggests, you build a cra
 
 ### Credits
 - **[cccm5](https://github.com/cccm5)** Current Lead Developer/Ticket Manager
-- **[eirikh1996](https://github.com/eirikh1996/)** Various feature additions
+- **[eirikh1996](https://github.com/eirikh1996/)** Various feature additions - [Movecraft for 1.8.8 - 1.15.2](https://github.com/eirikh1996/Movecraft)
 - **[Pulverizer](https://github.com/pulverizer)** Various feature additions - [Movecraft for Sponge](https://github.com/Pulverizer/Movecraft-for-Sponge)
 - **TheDigitalDev** Scuttle command
 - **[Loraxe42 (msummers123)](https://github.com/msummers123)** Previous Author/Lead Developer/Tester/Ticket Manager
