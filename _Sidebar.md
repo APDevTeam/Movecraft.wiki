@@ -30,3 +30,5 @@
 - [[Creating a watercraft]]
 - [[Creating an aircraft]]
 - [[Creating a ground vehicle]]
+# Add-ons
+- [[Movecraft add-ons]]
