@@ -6,6 +6,7 @@
 - [[Example Config]]
 - [[Example Craft File]]
 - [[Example Siege Config]]
+- [[Setting Up Sieges]]
 - [[Example Assault Config]]
 # Features
 - [[Repair States]]
