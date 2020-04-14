@@ -6,7 +6,7 @@ Siege is a mechanic that allow players to control WorldGuard regions
 4. Create nodes for each siege. Minimum 1 siege is required. You can name each node under the sieges root as you like.
 5. Under each node, you need to define the following parameters:
 | Parameter | Type | Description |
-| --- | --- | --- |
+|-------------|-------------|-------------|
 | RegionToControl | String | Defines the name of the region a player will gain control over if he/she wins a siege |
 | SiegeRegion | String | Defines the name of the region where fighting occurs and where the siege flagship must be present in order to win a siege. This should be a different region from the RegionToControl |
 | CraftsToWin | String list | Defines which craft types that are allowed as flagships during a siege |
