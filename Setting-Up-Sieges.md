@@ -5,6 +5,7 @@ Siege is a mechanic that allow players to control WorldGuard regions
 3. At the root of the file, type `sieges:` and make a new line.
 4. Create nodes for each siege. Minimum 1 siege is required. You can name each node under the sieges root as you like.
 5. Under each node, you need to define the following parameters:
+
 | Parameter | Type | Description |
 | ----------- | ----------- | ----------- |
 | RegionToControl | String | Defines the name of the region a player will gain control over if he/she wins a siege |
