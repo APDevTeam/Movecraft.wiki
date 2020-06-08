@@ -20,9 +20,11 @@
 | ProtectPilotedCrafts | Boolean | false | Determines if players should be able to mine blocks on piloted crafts |
 | RestrictSiBsToRegions | Boolean | false | **Deprecated** |
 | RequireCreatePerm | Boolean | false | **Deprecated** |
+| RequireNamePerm | Boolean | true | Require movecraft.name.place to place Name signs and movecraft.name.use to use Name signs |
 | SetHomeToCrewSign | Boolean | true | If essentials is loaded, determines if the players home bed should be set to their crew sign |
 | SilhouetteBlockCount | Int | 20 | |
 | SilhouetteViewDistance | Int | 200 | Determines the maximum distance at which craft silhouettes are displayed to players |
 | SinkCheckTicks | Double | 100.0 | Determines the amount of time between checks to determine if a craft is sinking |
 | TNTContactExplosives | Boolean | true | Determines if primed tnt should immediately explode when it comes into contact with a ship at a significant velocity |
 | TracerRateTicks | Double | 5.0 | Determines the amount of time between spawning a tracers while primed tnt is moving |
+| TracerMinDistance | Long | 60 | Determines the minimum distance from a player before tracers are rendered.
