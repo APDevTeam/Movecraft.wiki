@@ -16,6 +16,7 @@
 | IsPaper | Boolean |  | Determines if the server Movecraft is running on is paper. This is normally automatically detected |
 | Locale | String | en | Determines the language for Movecraft to use in text displays. Valid values include en, cz, and nl |
 | ManOverBoardTimeout | Int | 30 | Determines the time it takes for a craft to automatically release after the pilot leaves its vicinity |
+| MaxRemoteSigns | Int | -1 | Maximum number of remote signs that can be triggered at once.  Setting to -1 allows unlimited |
 | PilotTool | Int | 280 | Determines the item ID for the pilot tool |
 | ProtectPilotedCrafts | Boolean | false | Determines if players should be able to mine blocks on piloted crafts |
 | RestrictSiBsToRegions | Boolean | false | **Deprecated** |
