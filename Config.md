@@ -4,15 +4,16 @@
 | DisableShadowBlocks | Integer List | None | |
 | DisableSpillProtection | Boolean | false | Determines if Movecraft should automatically attempt to prevent flowing water from spilling off of moving crafts |
 | DurabilityOverride | BlockID : Int List | None | Overrides the default durability of a block for explosion prevention |
-| FadeWrecksAfter | Int | 0 | **Not Implemented.** Determines how long to wait before de-spawning sunken ships |
+| FadeWrecksAfter | Int | 0 | Determines how long to wait before de-spawning sunken ships |
 | FireballLifespan | Int | 6 | |
 | FireballPenetration | Boolean | true | |
+| ForbiddenRemoteSigns | String List | "Mounted, "Denied", "[private]" | List of strings that if found on a remote sign will cause it to not be activated |
 | IsPaper | Boolean | | Determines if the server Movecraft is running on is paper. This is normally automatically detected |
 | Locale | String | en | Determines the language for Movecraft to use in text displays. Valid values include en, cz, and nl |
 | ManOverBoardTimeout | Int | 30 | Determines the time it takes for a craft to automatically release after the pilot leaves its vicinity |
 | PilotTool | Int | 280 | Determines the item ID for the pilot tool |
 | ProtectPilotedCrafts | Boolean | false | Determines if players should be able to mine blocks on piloted crafts |
-| RestrictSiBsToRegions | Boolean | false | **Deprecated**|
+| RestrictSiBsToRegions | Boolean | false | **Deprecated** |
 | RequireCreatePerm | Boolean | false | **Deprecated** |
 | SetHomeToCrewSign | Boolean | true | If essentials is loaded, determines if the players home bed should be set to their crew sign |
 | SilhouetteBlockCount | Int | 20 | |
