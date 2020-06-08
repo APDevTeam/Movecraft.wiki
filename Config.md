@@ -1,7 +1,7 @@
 | Key | Type | Default | Description |
 | --- | ---- | ------- | ----------- |
 | AssaultRequiredDefendersOnline | Integer | 2 | Required number of online region members and owners to assault a region |
-| AssaultRequiredOwnersOnline | Integer | 2 | Required number of online region owners to assault a region |
+| AssaultRequiredOwnersOnline | Integer | 1 | Required number of online region owners to assault a region |
 | AssaultMaxBalance | Double | 5000000 | Maximum amount of balance accounted for in assault calculations |
 | AssaultOwnerWeightPercent | Integer | 100 | Weight of each online owner as a percent for cost calculations |
 | AssaultMemberWeightPercent | Integer | 100 | Weight of each member as a percent for cost calculations |
