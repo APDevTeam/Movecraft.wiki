@@ -20,6 +20,7 @@ The CRAFT-files are files that define a craft type. the format is .craft and are
 | allowVerticalMovement | Boolean | true | Determines if the craft can move on the vertical axis |
 | allowVerticalTakeoffAndLanding| Boolean | true | Determines if the craft can ascend immediately rather than needing to move horizontally before take off (similar to a plane on a runway) |
 | blockedByWater | Boolean | true | **Deprecated, use phase blocks instead.** Determines if the craft is blocked by water |
+| canBeNamed | Boolean | true | Determines if the craft can have a Name sign |
 | canCruise | Boolean | false | Determines if the craft can cruise |
 | canDirectControl | Boolean | true | Determines if the craft can use the direct control mode for piloting |
 | canFly | Boolean | true | **Deprecated, use phase blocks instead.** Determines if the craft is blocked by water |
@@ -71,9 +72,13 @@ The CRAFT-files are files that define a craft type. the format is .craft and are
 | vertCruiseSpeed | Double |  | If set, overrides the default cruise speed when cruising vertically |
 
 moveblocks?
-canBeNamed?
+
 maxStaticMove?
+
 mustBeSubcraft?
+
 gravityInclineDistance?
+
 gravityDropDistance?
+
 collisionSound?
