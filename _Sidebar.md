@@ -32,5 +32,6 @@
 - [[Creating a watercraft]]
 - [[Creating an aircraft]]
 - [[Creating a ground vehicle]]
+- [[Upgrading-to-7.0]]
 # Add-ons
 - [[Movecraft add-ons]]
