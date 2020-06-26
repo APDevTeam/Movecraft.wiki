@@ -10,4 +10,4 @@ dynamicLagSpeedFactor adjusts the rate at which crafts are punished for their la
 dynamicLagMinSpeed is the minimum speed a craft will be penalized to.
 
 
-I recommend numbers around 0.25 for the speed factor and 0.875 for the power factor, along with a minSpeed of around 0.25.
+I recommend numbers around 0.25 for the speed factor and 0.875 for the power factor, along with a minSpeed of around 1.
