@@ -28,6 +28,7 @@ The CRAFT-files are files that define a craft type. the format is .craft and are
 | canHoverOverWater | Boolean | true | **Deprecated. Use forbiddenHoverOverBlocks instead** Determines if hovering craft can treat water as a surface to hover over |
 | canStaticMove | Boolean | false | (?) |
 | canTeleport | Boolean | false | Determines if the craft can use the teleport sign feature |
+| canSwitchWorld | Boolean | false | Determines if the craft can switch worlds using the teleport sign feature |
 | chestPenalty | Boolean | 0.0 | Determines the penalty per chest for dynamic lag speed enabled craft |
 | collisionExplosion | Float | 0.0 | If non-zero, causes an explosion when the craft collides with a solid object |
 | cruiseOnPilot | Boolean | false | Determines if the craft should immediately begin cruising while piloting |
