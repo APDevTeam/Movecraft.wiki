@@ -53,7 +53,16 @@ Rmove:
 <x>,<y>,<z>
 `
 
-The second line will specify the movement in the format X,Y,Z where X is the number of blocks to move left (negative) or right (positive), Y is the number of blocks to move down (negative) or up (positive), and Z is the number of blocks to move backwards (negative) or forwards (positive), For example, specifying 1,-2,3 would move the craft 1 block to the left, 2 blocks down, and 3 blocks forwards. The direction of the move is interpreted from the sign's orientation. This sign must be placed on the side of a block. To prevent abuse, this is typically limited by the maxStaticMove setting in the .craft file. Also this sign will not function unless canStaticMove is set to true in the .craft file. Using these signs it is possible to make a craft that can be controlled with no pilot tool. 
+The second line will specify the movement in the format X,Y,Z where X is the number of blocks to move left (negative) or right (positive), Y is the number of blocks to move down (negative) or up (positive), and Z is the number of blocks to move backwards (negative) or forwards (positive), For example, specifying 1,-2,3 would move the craft 1 block to the left, 2 blocks down, and 3 blocks forwards. The direction of the move is interpreted from the sign's orientation. This sign must be placed on the side of a block. To prevent abuse, this is typically limited by the maxStaticMove setting in the .craft file. Also this sign will not function unless canStaticMove is set to true in the .craft file. Using these signs it is possible to make a craft that can be controlled with no pilot tool.
+
+### Teleport:
+`
+Teleport:
+<x>,<y>,<z>
+[world]
+`
+
+The second line will specify the destination coordinates in the format X,Y,Z. The third line will specify the destination world. For example, specifying 10,80,20 on the second line and world_the_end on the third line would move the craft so that the sign is at x=10, y=80, and z=20 in the world named world_the_end. The direction of the move is interpreted from the sign's orientation. This sign will not function unless canTeleport is set to true in the .craft file. Also, the third line will be ignored unless canSwitchWorld is set to true in the .craft file.
 
 ## Director Signs
 See [Directors](https://github.com/APDevTeam/Movecraft/wiki/Directors) for more information.
