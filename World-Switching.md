@@ -3,11 +3,11 @@ When using a teleport sign you can specify a specific world to teleport to. Note
 
 ### Usage
 A sign with this text:
-```
+`
 Teleport:
 10,100,10
 world_the_end
-```
+`
 will teleport the craft so that the sign is located at x=10, y=100, z=10, in the world named `world_the_end`.
 
 ## Nether Portals
