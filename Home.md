@@ -2,14 +2,16 @@ Welcome to the Movecraft wiki!
 
 This is the Wiki for the Movecraft plugin. As the name suggests, you build a craft composed of Minecraft blocks and move them.
 
+The Movecraft Ecosystem now includes
+
 ### Credits
 - **[cccm5](https://github.com/cccm5)** Current Lead Developer/Ticket Manager
-- **[eirikh1996](https://github.com/eirikh1996/)** Various feature additions - [Movecraft for 1.8.8 - 1.15.2](https://github.com/eirikh1996/Movecraft)
+- **[TylerS1066](http://github.com/tylers1066)** Developer/Tester - Airship Pirates Owner
+- **[eirikh1996](https://github.com/eirikh1996/)** Various feature additions - [Movecraft for 1.8.8 - 1.13+](https://github.com/eirikh1996/Movecraft)
 - **[Pulverizer](https://github.com/pulverizer)** Various feature additions - [Movecraft for Sponge](https://github.com/Pulverizer/Movecraft-for-Sponge)
 - **TheDigitalDev** Scuttle command
 - **[Loraxe42 (msummers123)](https://github.com/msummers123)** Previous Author/Lead Developer/Tester/Ticket Manager
 - **[AJCStriker](https://github.com/AJCStriker)** Previous Manager/Author/Maintainer
-- **[TylerS1066](http://github.com/tylers1066)** Tester - Airship Pirates Owner
 - **[FrozenBeard](https://github.com/FrozenBeard)** Tester/Documenter - [PirateCraft Owner](http://www.piratemc.com)
 - **[C_Corp2002](https://github.com/ccorp2002)** Documenter - [ColossalCombat Owner](https://www.planetminecraft.com/server/colossal-combat-4-0-1-9-x-1-13-x/)
 - **VariousArtist** Previous Tester/Ticket Manager/Documenter
