@@ -8,6 +8,7 @@
 | AllowCrewSigns | Boolean | true | Determines if players can utilize the crew sign feature |
 | DisableShadowBlocks | Integer List | None | |
 | DisableSpillProtection | Boolean | false | Determines if Movecraft should automatically attempt to prevent flowing water from spilling off of moving crafts |
+| DisableIceForm | Boolean | true | Determines if ice forming should be disabled on crafts |
 | DurabilityOverride | BlockID : Int List | None | Overrides the default durability of a block for explosion prevention |
 | FadeWrecksAfter | Int | 0 | Determines how long to wait before de-spawning sunken ships |
 | FireballLifespan | Int | 6 | |
