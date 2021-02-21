@@ -18,7 +18,7 @@ Flag | Effect | Notes
 ## Command Permissions
 Flag | Effect | Notes
 -----|--------|------
-movecraft.commands.release | Required to use any movecraft command | Without this, any other command permission will not function
+movecraft.commands| Required to use any movecraft command | Without this, any other command permission will not function
 movecraft.commands.release | Required to use the release command
 movecraft.commands.pilot | Required to use the pilot command
 movecraft.commands.rotate | Required to use the rotate command
