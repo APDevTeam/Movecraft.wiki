@@ -14,4 +14,4 @@ The direct control mode has changed in v6. Now it only affects cruising: if you 
 | 1.11.x  | [Latest Release](https://github.com/APDevTeam/Movecraft/releases)  |
 | 1.10.x  | [Latest Release](https://github.com/APDevTeam/Movecraft/releases)  |
 
-* Eirik's version supports the latest MC versions but has some game breaking bugs.  We recommend that you do not run it on a large scale production server.
+*Eirik's version supports the latest MC versions but has some game breaking bugs.  We recommend that you do not run it on a large scale production server.
