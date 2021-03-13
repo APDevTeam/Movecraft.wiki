@@ -10,7 +10,6 @@ This page is a list of plugins that hook into the Movecraft API
 | Movecraft-Towny | TylerS1066 | Towny integration with Movecraft | [Yes](https://github.com/TylerS1066/Movecraft-Towny) | WIP |
 | Beaming | TylerS1066 | Become Spock with beaming to a crewbed! | [Yes](https://github.com/APDevTeam/Beaming) | [Yes](https://www.spigotmc.org/resources/beaming.8094/) |
 | Movecraft-Factions | eirikh1996 | Compatibility plugin for Movecraft and Factions | [Yes](https://github.com/eirikh1996/Movecraft-Factions) | [Yes](https://www.spigotmc.org/resources/movecraft-factions.72188/) |
-| Movecraft-WorldBorder | eirikh1996 | Compatibility plugin for Movecraft and WorldBorder | [Yes](https://github.com/eirikh1996/Movecraft-WorldBorder) | Yes |
 | Movecraft-GriefPrevention | eirikh1996 | Compatibility plugin for Movecraft and GriefPrevention | [Yes](https://github.com/eirikh1996/MovecraftPlotsquared) | [Yes](https://www.spigotmc.org/resources/movecraft-griefprevention.72201/) |
 | Movecraft-RedProtect | eirikh1996 | Compatibility plugin for Movecraft and RedProtect | [Yes](https://github.com/eirikh1996/Movecraft-RedProtect) | [Yes](https://www.spigotmc.org/resources/movecraft-redprotect.72211/) |
 | Movecraft-PlotSquared | eirikh1996 | Compatibility plugin for Movecraft and PlotSquared | [Yes](https://github.com/eirikh1996/MovecraftPlotsquared) | [Yes](https://www.spigotmc.org/resources/movecraft-plotsquared.72192/) |
