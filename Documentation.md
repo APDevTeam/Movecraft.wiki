@@ -2,7 +2,7 @@ Here is a documentation of the Movecraft API
 
 # Adding Movecraft to your plugin
 
-Currently, there is no Maven repository available for Movecraft, meaning that the Movecraft JAR must be manually imported to your project. On Maven, this can be done by setting the scope of the artifact to system and setting systemPath to the path where the jar is located
+Movecraft is hosted in [GitHub Packages](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry) as a maven repository.  Unfortunately, GitHub Packages does not yet allow anonymous access, and therefore you will need to setup your maven settings as per [these instructions](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry#authenticating-to-github-packages).
 
 # Events
 
