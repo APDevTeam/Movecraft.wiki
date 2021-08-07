@@ -29,7 +29,6 @@ You can track GitHub's progress on allowing anonymous access [here](https://gith
 
 | Event | Description | Cancellable |
 | ------------- | ------------- | ------------- |
-| CraftEvent | Base event for all craft-related events | No, but some events extending from this are |
 | CraftCollisionEvent | Called when a craft collides with a solid block | No |
 | CraftDetectEvent | Called when a craft is detected | Yes |
 | CraftPilotEvent | Called when a player pilots a craft | No |
