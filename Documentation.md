@@ -12,6 +12,8 @@ Movecraft is hosted in [GitHub Packages](https://docs.github.com/en/packages/wor
 </dependency>
 ```
 
+You can track GitHub's progress on allowing anonymous access [here](https://github.community/t/download-from-github-package-registry-without-authentication/14407).
+
 # Events
 
 | Event | Description | Cancellable |
