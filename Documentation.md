@@ -8,6 +8,7 @@ Movecraft is hosted in [GitHub Packages](https://docs.github.com/en/packages/wor
   <groupId>net.countercraft</groupId>
   <artifactId>movecraft</artifactId>
   <version>LATEST</version>
+  <scope>provided</scope>
 </dependency>
 ```
 
