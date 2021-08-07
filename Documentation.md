@@ -2,14 +2,25 @@ Here is a documentation of the Movecraft API
 
 # Adding Movecraft to your plugin
 
-Movecraft is hosted in [GitHub Packages](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry) as a maven repository.  Unfortunately, GitHub Packages does not yet allow anonymous access, and therefore you will need to setup your maven settings as per [these instructions](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry#authenticating-to-github-packages).  You will then want to add the following to your pom.xml's dependency section:
+Movecraft is hosted in [GitHub Packages](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry) as a maven repository.  Unfortunately, GitHub Packages does not yet allow anonymous access, and therefore you will need to setup your maven settings as per [these instructions](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry#authenticating-to-github-packages).  You will then want to add the following to your pom.xml's dependency and repository sections:
 ```xml
-<dependency>
-  <groupId>net.countercraft</groupId>
-  <artifactId>movecraft</artifactId>
-  <version>LATEST</version>
-  <scope>provided</scope>
-</dependency>
+        <dependency>
+          <groupId>net.countercraft</groupId>
+          <artifactId>movecraft</artifactId>
+          <version>LATEST</version>
+          <scope>provided</scope>
+        </dependency>
+        <repository>
+            <id>github</id>
+            <name>GitHub APDevTeam/Movecraft Apache Maven Packages</name>
+            <url>https://maven.pkg.github.com/APDevTeam/Movecraft</url>
+            <releases>
+                <enabled>true</enabled>
+            </releases>
+            <snapshots>
+                <enabled>true</enabled>
+            </snapshots>
+        </repository>
 ```
 
 You can track GitHub's progress on allowing anonymous access [here](https://github.community/t/download-from-github-package-registry-without-authentication/14407).
