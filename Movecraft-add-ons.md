@@ -13,4 +13,4 @@ This page is a list of plugins that hook into the Movecraft API
 | Movecraft-GriefPrevention | eirikh1996 | Compatibility plugin for Movecraft and GriefPrevention | [Yes](https://github.com/eirikh1996/MovecraftPlotsquared) | [Yes](https://www.spigotmc.org/resources/movecraft-griefprevention.72201/) |
 | Movecraft-RedProtect | eirikh1996 | Compatibility plugin for Movecraft and RedProtect | [Yes](https://github.com/eirikh1996/Movecraft-RedProtect) | [Yes](https://www.spigotmc.org/resources/movecraft-redprotect.72211/) |
 | Movecraft-PlotSquared | eirikh1996 | Compatibility plugin for Movecraft and PlotSquared | [Yes](https://github.com/eirikh1996/MovecraftPlotsquared) | [Yes](https://www.spigotmc.org/resources/movecraft-plotsquared.72192/) |
-| Movecraft-Space | eirikh1996 | Space travel addon for Movecraft | Yes | Yes
+| Movecraft-Space | eirikh1996 | Space travel addon for Movecraft | [Yes](https://github.com/eirikh1996/Movecraft-Space) | [Yes](https://www.spigotmc.org/resources/movecraft-space.85677/) |
