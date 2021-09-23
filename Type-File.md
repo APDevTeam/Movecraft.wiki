@@ -13,8 +13,8 @@ The CRAFT-files are files that define a craft type. the format is .craft and are
 # Optional flags
 | Key  | Variable Type | Default | Description |
 | ------------- | ------------- | ------------- | ------------- |
-| allowAADirectorSign| Boolean | true | Determines if the craft can utilize the anti aircraft director feature |
-| allowCannonDirectorSign| Boolean | true | Determines if the craft can utilize the cannon director feature |
+| allowAADirectorSign| Boolean | true | Determines if the craft can utilize the anti aircraft director feature **Removed, use Movecraft-Combat** |
+| allowCannonDirectorSign| Boolean | true | Determines if the craft can utilize the cannon director feature **Removed, use Movecraft-Combat** |
 | allowHorizontalMovement| Boolean | true | Determines if the craft can move on the horizontal axis |
 | allowRemoteSign | Boolean | true | Determines if the craft can utilize the remote sign feature |
 | allowVerticalMovement | Boolean | true | Determines if the craft can move on the vertical axis |
