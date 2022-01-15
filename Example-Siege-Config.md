@@ -1,5 +1,5 @@
 Once configured to the user's needs/specifications, put this file in:
-'(server-root)/plugins/Movecraft'
+'(server-root)/plugins/Movecraft-Warfare'
 
 This is an example 'siege.yml' file, which works with Movecraft Versions 5 and up.
 All siege configurations go in here.
@@ -62,3 +62,4 @@ sieges:
 # This is the Upper range, best to configure this value to be the sum of 'DelayBeforeStart:' and 'SiegeDuration:' values. (In seconds)
               ScheduleEnd: 3600
 ```
+
