@@ -1,6 +1,5 @@
 # Version support
-
-| Minecraft Version  | Movecraft Version | Support Stage |
+| Minecraft Version | Movecraft Version | Support Stage |
 | ------------- | ------------- | ------------- |
 | 1.19.x | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)* | Experimental |
 | 1.18.x | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)* | Experimental |
@@ -24,6 +23,7 @@
 *As always with Alpha releases, these are not to be used on a production server or anything you care about.
 
 
+
 # 8.0.0 Alphas won't load!
 If the error is an `UnsupportedClassVersionError`, verify that you have installed Java 13+ and are using it for running your server.
 
@@ -31,7 +31,14 @@ If the error is an `UnknownDependencyException` then verify that you have an up-
 
 If there is an error loading craft types stating that there is no valid tag, verify that the `file/movecraft-data.zip` datapack is loaded and enabled by running `/datapack list`.  If the datapack does not show up, stop the server, set `GeneratedDatapack: false` in the `plugins/Movecraft/config.yml` file, and restart the server.  Sometimes it takes a few times to get the datapack to load due to limitations in the Spigot API.
 
-# Direct control mode
 
+
+# What tags are available?
+Vanilla Minecraft has a number of block tags by default, you can find them listed [here](https://minecraft.fandom.com/wiki/Tag#Blocks).
+In addition, Movecraft adds its own datapack with some more tags, you can find them listed [here](https://github.com/APDevTeam/Movecraft/tree/main/modules/datapack/src/main/resources/movecraft-data/data/minecraft/tags/blocks).
+
+
+
+# Direct control mode
 The direct control mode has changed in v6. Now it only affects cruising: if you select the 4th slot in the hotbar it banks left, if you select the 6th slot it banks right.
 
