@@ -2,9 +2,9 @@
 
 | Minecraft Version  | Movecraft Version | Support Stage |
 | ------------- | ------------- | ------------- |
-| 1.19.x  | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)*  | Active Development |
-| 1.18.x  | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)*  | Active Development |
-| 1.17.x  | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)*  | Active Development |
+| 1.19.x  | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)*  | Snapshot |
+| 1.18.x  | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)*  | Snapshot |
+| 1.17.x  | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)*  | Snapshot |
 | 1.16.x  | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)*  | Active Development |
 | 1.15.x  | [8.0.0-a.6](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0-a.6)*  | Unsupported |
 | 1.14.x  | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)*  | Maintenance |
