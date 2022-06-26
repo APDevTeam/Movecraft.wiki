@@ -1,7 +1,7 @@
 # Version support
 | Minecraft Version | Movecraft Version | Support Stage |
 | ------------- | ------------- | ------------- |
-| 1.19.x | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)* | Experimental |
+| 1.19.x | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)** | Unsupported |
 | 1.18.x | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)* | Experimental |
 | 1.17.x | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)* | Experimental |
 | 1.16.x | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development |
@@ -22,6 +22,7 @@
 
 *As always with Alpha releases, these are not to be used on a production server or anything you care about.
 
+**As always with Dev Builds, expect no support or full functionality.
 
 
 # 8.0.0 Alphas won't load!
