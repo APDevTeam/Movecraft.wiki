@@ -28,8 +28,6 @@
 # 8.0.0 Alphas won't load!
 If the error is an `UnsupportedClassVersionError`, verify that you have installed Java 13+ and are using it for running your server.
 
-If the error is an `UnknownDependencyException` then verify that you have an up-to-date version of [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) installed.
-
 If there is an error loading craft types stating that there is no valid tag, verify that the `file/movecraft-data.zip` datapack is loaded and enabled by running `/datapack list`.  If the datapack does not show up, stop the server, set `GeneratedDatapack: false` in the `plugins/Movecraft/config.yml` file, and restart the server.  Sometimes it takes a few times to get the datapack to load due to limitations in the Spigot API.
 
 
