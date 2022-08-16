@@ -5,7 +5,7 @@
 | 1.18.2 | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)* | Experimental |
 | 1.17.1 | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)* | Experimental |
 | 1.16.5 | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development |
-| 1.15.2 | [8.0.0-a.6](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0-a.6)* | Unsupported |
+| 1.15.2 | [8.0.0-a.6](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0-a.6) | Unsupported |
 | 1.14.4 | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases) | Maintenance |
 | 1.13.x | Unsupported due to Spigot API limitations (tags) | Unsupported |
 | 1.12.2 | [7.0.0](https://github.com/APDevTeam/Movecraft/releases/tag/7.0.0) | Maintenance |
@@ -20,9 +20,9 @@
 | 1.0.0 | [0.7.3](https://dev.bukkit.org/projects/movecraft/files/553267) | Unsupported |
 
 
-*As always with Alpha releases, these are not to be used on a production server or anything you care about.
+*As always with Experimental Suppprt, these are not to be used on a production server or anything you care about.
 
-**As always with Dev Builds, expect no support or full functionality.
+**As always with Dev Builds, expect no support or missing functionality.
 
 
 # 8.0.0 Alphas won't load!
