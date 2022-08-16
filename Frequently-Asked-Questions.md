@@ -1,7 +1,7 @@
 # Version support
 | Minecraft Version | Movecraft Version | Support Stage |
 | ------------- | ------------- | ------------- |
-| 1.19.1 | [Latest Alpha Builds](https://github.com/APDevTeam/Movecraft/releases)* | Experimental |
+| 1.19.1 | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)* | Experimental |
 | 1.18.2 | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)* | Experimental |
 | 1.17.1 | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)* | Experimental |
 | 1.16.5 | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development |
