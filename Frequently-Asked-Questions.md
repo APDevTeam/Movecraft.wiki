@@ -1,7 +1,7 @@
 # Version support
 | Minecraft Version | Movecraft Version | Support Stage |
 | ------------- | ------------- | ------------- |
-| 1.19.1 | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)* | Experimental |
+| 1.19.2 | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)* | Experimental |
 | 1.18.2 | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)* | Experimental |
 | 1.17.1 | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases)* | Experimental |
 | 1.16.5 | [Latest Alpha Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development |
@@ -20,7 +20,7 @@
 | 1.0.0 | [0.7.3](https://dev.bukkit.org/projects/movecraft/files/553267) | Unsupported |
 
 
-*As always with Experimental Suppprt, these are not to be used on a production server or anything you care about.
+*As always with Experimental Support, these are not to be used on a production server or anything you care about.
 
 **As always with Dev Builds, expect no support or missing functionality.
 
