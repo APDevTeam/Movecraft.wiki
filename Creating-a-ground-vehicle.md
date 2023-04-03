@@ -5,9 +5,7 @@ In addition to the mandatory craft flags, the following flags must be used to ma
 ```yaml
 useGravity: true
 forbiddenHoverOverBlocks:
-   - STATIONARY_WATER
    - WATER
-   - STATIONARY_LAVA
    - LAVA
 passthroughBlocks:
    - LONG_GRASS
