@@ -2,6 +2,7 @@
 | Minecraft Version (NMS revision) | Movecraft Version | Support Stage |
 | ------------- | ------------- | ------------- |
 | 1.19.4 (v1_19_R3) | [Latest Dev Build](https://github.com/APDevTeam/Movecraft/actions)** | Experimental |
+| 1.19.3 (v1_19_R2) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development |
 | 1.18.2 (v1_18_R2) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development |
 | 1.17.1 (v1_17_R1) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development |
 | 1.16.5 (v1_16_R3) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development |
