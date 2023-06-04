@@ -1,13 +1,12 @@
 # Version support
 | Minecraft Version (NMS revision) | Movecraft Version | Support Stage |
 | ------------- | ------------- | ------------- |
-| 1.19.4 (v1_19_R3) | [Latest Dev Build](https://github.com/APDevTeam/Movecraft/actions)** | Experimental |
-| 1.19.3 (v1_19_R2) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development |
+| 1.19.4 (v1_19_R3) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development |
 | 1.18.2 (v1_18_R2) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development |
-| 1.17.1 (v1_17_R1) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development |
+| 1.17.1 (v1_17_R1) | [8.0.0 Beta 1](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-1) | Active Development |
 | 1.16.5 (v1_16_R3) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development |
 | 1.15.2 (v1_15_R1) | [8.0.0 Alpha 6](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0-a.6) | Unsupported |
-| 1.14.4 (v1_14_R1) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Maintenance |
+| 1.14.4 (v1_14_R1) | [8.0.0 Beta 1](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-1) | Maintenance |
 | 1.12.2 (v1_12_R1) | [7.0.0](https://github.com/APDevTeam/Movecraft/releases/tag/7.0.0) | Maintenance |
 | 1.11.2 (v1_11_R1) | [7.0.0](https://github.com/APDevTeam/Movecraft/releases/tag/7.0.0) | Maintenance |
 | 1.10.2 (v1_10_R1) | [7.0.0](https://github.com/APDevTeam/Movecraft/releases/tag/7.0.0) | Maintenance |
