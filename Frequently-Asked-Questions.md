@@ -16,7 +16,7 @@
 | 1.7.x | [4.0.1](https://dev.bukkit.org/projects/movecraft/files/873655) | Unsupported |
 | 1.6.x | [4.0.1](https://dev.bukkit.org/projects/movecraft/files/873655) | Unsupported |
 | 1.5.x | [3.1.26](https://dev.bukkit.org/projects/movecraft/files/699667) | Unsupported |
-| 1.2.5 | [8.6](https://dev.bukkit.org/projects/movecraft/files/594064) | Unsupported |
+| 1.2.5 | [0.8.6](https://dev.bukkit.org/projects/movecraft/files/594064) | Unsupported |
 | 1.0.0 | [0.7.3](https://dev.bukkit.org/projects/movecraft/files/553267) | Unsupported |
 
 
