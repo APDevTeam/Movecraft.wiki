@@ -5,7 +5,7 @@ The CRAFT-files are files that define a craft type. the format is .craft and are
 | ------------- | ------------- | ------------- |
 | name  | String | Defines the name of the craft |
 | maxSize  | Integer  | Determines the maximum size of the craft |
-| minSize | Integer | Determines the minimum size of the |
+| minSize | Integer | Determines the minimum size of the craft |
 | allowedBlocks | Block ID List | Determines the blocks that are allowed on the craft |
 | speed | Double | Determines the speed of the craft in meters per second |
 
