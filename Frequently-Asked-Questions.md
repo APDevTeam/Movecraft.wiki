@@ -33,5 +33,5 @@ If there is an error loading craft types stating that there is no valid tag, ver
 
 
 # What tags are available?
-Vanilla Minecraft has a number of block tags by default, you can find them listed [here](https://minecraft.fandom.com/wiki/Tag#Blocks).
+Vanilla Minecraft has a number of block tags by default, you can find them listed [here](https://minecraft.wiki/w/Tag#Blocks).
 In addition, Movecraft adds its own datapack with some more tags, you can find them listed [here](https://github.com/APDevTeam/Movecraft/tree/main/modules/datapack/src/main/resources/movecraft-data/data/minecraft/tags/blocks).
