@@ -12,7 +12,7 @@ The Movecraft Ecosystem now includes
 - **TheDigitalDev** Scuttle command
 - **[Loraxe42 (msummers123)](https://github.com/BaccaYarro)** Previous Author/Lead Developer/Tester/Ticket Manager
 - **[AJCStriker](https://github.com/AJCStriker)** Previous Manager/Author/Maintainer
-- **[FrozenBeard](https://github.com/FrozenBeard)** Tester/Documenter - [PirateCraft Owner](http://www.piratemc.com)
+- **[TomLewis](https://github.com/TomLewis)** Tester/Documenter - [PirateCraft Owner (GodsDead)](http://www.piratemc.com)
 - **[C_Corp2002](https://github.com/ccorp2002)** Documenter - [ColossalCombat Owner](https://www.planetminecraft.com/server/colossal-combat-4-0-1-9-x-1-13-x/)
 - **VariousArtist** Previous Tester/Ticket Manager/Documenter
 - **TBMC** General Contributions
