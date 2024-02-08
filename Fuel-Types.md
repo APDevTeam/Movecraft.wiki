@@ -1,5 +1,5 @@
 # Craft Fuel Types
-You can require your Movecraft crafts to use fuel in a furnace to move, there are some default fuels to get started quick, all you need is to set `fuelBurnRate: 1.0` in your craft file to enable crafts requiring fuel.
+You can require your Movecraft to use fuel in a furnace to move, there are some default fuels to get started quick, all you need is to set `fuelBurnRate: 1.0` in your [Craft file](https://github.com/APDevTeam/Movecraft/wiki/Type-File) to enable crafts requiring fuel.
 The default items are `coal_block`, `coal` & `charcoal` that can be used, these have their own burn rates.
 
 You can set specific fuel and their burn rates by adding `fuelTypes:` to your craft file.
