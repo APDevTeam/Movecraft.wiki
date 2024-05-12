@@ -4,7 +4,7 @@
 | 1.20.6 (v1_20_R4) | [Latest Dev Build](https://github.com/APDevTeam/Movecraft/actions) | Active Development |
 | 1.20.1 (v1_20_R1) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Maintenance  |
 | 1.19.4 (v1_19_R3) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Maintenance |
-| 1.18.2 (v1_18_R2) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development |
+| 1.18.2 (v1_18_R2) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Maintenance  |
 | 1.17.1 (v1_17_R1) | [8.0.0 Beta 1](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-1) | Unsupported |
 | 1.16.5 (v1_16_R3) | [8.0.0 Beta 2](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-2) | Unsupported |
 | 1.15.2 (v1_15_R1) | [8.0.0 Alpha 6](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0-a.6) | Unsupported |
