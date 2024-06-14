@@ -1,7 +1,7 @@
 # Version support
 | Minecraft Version (NMS revision) | Movecraft Version | Support Stage |
 | ------------- | ------------- | ------------- |
-| 1.20.6 (v1_20_R4) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development |
+| 1.20.6 (v1_20_R4) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development*** |
 | 1.19.4 (v1_19_R3) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Maintenance |
 | 1.18.2 (v1_18_R2) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Maintenance  |
 | 1.17.1 (v1_17_R1) | [8.0.0 Beta 1](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-1) | Unsupported |
@@ -23,6 +23,8 @@
 *As always with Experimental Support, these are not to be used on a production server or anything you care about.
 
 **As always with Dev Builds, expect no support or missing functionality.
+
+***See [#647](https://github.com/APDevTeam/Movecraft/issues/647) for Paper support.
 
 # Movecraft 8 (or it's addons) won't load!
 If the error is an `UnsupportedClassVersionError`, verify that you have installed Java 13+ and are using it for running your server.
