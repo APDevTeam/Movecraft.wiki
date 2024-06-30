@@ -1,16 +1,17 @@
 # Version support
-| Minecraft Version (NMS revision) | Movecraft Version | Support Stage |
+| Minecraft Version | Movecraft Version | Support Stage |
 | ------------- | ------------- | ------------- |
-| 1.20.6 (v1_20_R4) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development*** |
-| 1.19.4 (v1_19_R3) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Maintenance |
-| 1.18.2 (v1_18_R2) | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Maintenance  |
-| 1.17.1 (v1_17_R1) | [8.0.0 Beta 1](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-1) | Unsupported |
-| 1.16.5 (v1_16_R3) | [8.0.0 Beta 2](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-2) | Unsupported |
-| 1.15.2 (v1_15_R1) | [8.0.0 Alpha 6](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0-a.6) | Unsupported |
-| 1.14.4 (v1_14_R1) | [8.0.0 Beta 1](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-1) | Unsupported |
-| 1.12.2 (v1_12_R1) | [7.0.0](https://github.com/APDevTeam/Movecraft/releases/tag/7.0.0) | Unsupported |
-| 1.11.2 (v1_11_R1) | [7.0.0](https://github.com/APDevTeam/Movecraft/releases/tag/7.0.0) | Unsupported |
-| 1.10.2 (v1_10_R1) | [7.0.0](https://github.com/APDevTeam/Movecraft/releases/tag/7.0.0) | Unsupported |
+| 1.21 | [Latest Dev Build](https://github.com/APDevTeam/Movecraft/actions) | Active Development** |
+| 1.20.6 | [Latest Dev Build](https://github.com/APDevTeam/Movecraft/actions) | Maintenance |
+| 1.19.4 | [8.0.0 Beta 3](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-3) | Unsupported |
+| 1.18.2 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Maintenance  |
+| 1.17.1 | [8.0.0 Beta 1](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-1) | Unsupported |
+| 1.16.5 | [8.0.0 Beta 2](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-2) | Unsupported |
+| 1.15.2 | [8.0.0 Alpha 6](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0-a.6) | Unsupported |
+| 1.14.4 | [8.0.0 Beta 1](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-1) | Unsupported |
+| 1.12.2 | [7.0.0](https://github.com/APDevTeam/Movecraft/releases/tag/7.0.0) | Unsupported |
+| 1.11.2 | [7.0.0](https://github.com/APDevTeam/Movecraft/releases/tag/7.0.0) | Unsupported |
+| 1.10.2 | [7.0.0](https://github.com/APDevTeam/Movecraft/releases/tag/7.0.0) | Unsupported |
 | 1.9.x | [5.0.0](https://dev.bukkit.org/projects/movecraft/files/944762) | Unsupported |
 | 1.8.x | [4.0.1](https://dev.bukkit.org/projects/movecraft/files/882670) | Unsupported |
 | 1.7.x | [4.0.1](https://dev.bukkit.org/projects/movecraft/files/873655) | Unsupported |
@@ -24,14 +25,9 @@
 
 **As always with Dev Builds, expect no support or missing functionality.
 
-***See [#647](https://github.com/APDevTeam/Movecraft/issues/647) for Paper support.
-
 # Movecraft 8 (or it's addons) won't load!
-If the error is an `UnsupportedClassVersionError`, verify that you have installed Java 13+ and are using it for running your server.
-
-If there is an error loading craft types stating that there is no valid tag, verify that the `file/movecraft-data.zip` datapack is loaded and enabled by running `/datapack list`.  If the datapack does not show up, stop the server, set `GeneratedDatapack: false` in the `plugins/Movecraft/config.yml` file, and restart the server.  Sometimes it takes a few times to get the datapack to load due to limitations in the Spigot API.
-
+If there is an error loading craft types stating that there is no valid tag, verify that the `file/movecraft-data.zip` datapack is loaded and enabled by running `/datapack list`.  If the datapack does not show up, restart the server and Movecraft should automatically save it.  Sometimes it takes a few times to get the datapack to load due to limitations in the Paper API.
 
 # What tags are available?
 Vanilla Minecraft has a number of block tags by default, you can find them listed [here](https://minecraft.wiki/w/Tag#Blocks).
-In addition, Movecraft adds its own datapack with some more tags, you can find them listed [here](https://github.com/APDevTeam/Movecraft/tree/main/datapack/src/main/resources/movecraft-data/data/minecraft/tags/blocks).
+In addition, Movecraft adds its own datapack with some more tags, you can find them listed [here](https://github.com/APDevTeam/Movecraft/tree/main/datapack/src/main/resources/movecraft-data/data/minecraft/tags/block).
