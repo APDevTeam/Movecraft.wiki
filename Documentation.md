@@ -42,7 +42,7 @@ dependencies {
 7. GitHub Actions is configured to publish to PaperMC's Hangar on every release.
 8. GitHub Actions is configured to add the built jar (with version in the filename) to the release.
 
-Reference our [`build.gradle.kts`](https://github.com/APDevTeam/Movecraft-CoreProtect/blob/main/build.gradle.kts) and [`gradle.yml`](https://github.com/APDevTeam/Movecraft-CoreProtect/blob/main/.github/workflows/gradle.yml) on how to replicate this behavior on your own plugins.  For Hangar publishing you will need to follow [PaperMC's documentation](https://docs.papermc.io/misc/hangar-publishing#github-actions-workflow) to set up a token as a repository secret.
+Reference our [`build.gradle.kts`](https://github.com/APDevTeam/Movecraft-CoreProtect/blob/main/build.gradle.kts) and [`gradle.yml`](https://github.com/APDevTeam/Movecraft-CoreProtect/blob/main/.github/workflows/gradle.yml) on how to replicate this behavior on your own plugins.  For Hangar publishing you will need to follow [PaperMC's documentation](https://docs.papermc.io/misc/hangar-publishing#github-actions-workflow) on to set up a token as a repository secret.
 
 ## Outdated getting started (Maven instructions)
 Movecraft is hosted in [GitHub Packages](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry) as a maven repository.  Unfortunately, GitHub Packages does not yet allow anonymous access, and therefore you will need to setup your maven settings as per [these instructions](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry#authenticating-to-github-packages).  You will then want to add the following to your pom.xml's dependency and repository sections:
