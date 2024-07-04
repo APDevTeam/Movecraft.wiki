@@ -31,6 +31,17 @@ dependencies {
 | ItemHarvestEvent | Called when a craft harvest blocks defined under 'harvestBlocks' | No |
 | SignTranslateEvent | Called when a sign on a moving craft is translated | No |
 
+# Advanced builds and continuous integration
+[Movecraft-CoreProtect](https://github.com/APDevTeam/Movecraft-CoreProtect) is our example plugin of an exemplary build configuration with a number of advanced features:
+1. Gradle automatically embeds the project version in `plugin.yml`
+2. Gradle includes the license in the jar file
+3. Gradle can publish to GitHub Packages
+4. Gradle can publish to PaperMC's Hangar
+5. GitHub Actions is set up to build a jar on every push, pull request, and workflow dispatch.
+6. GitHub Actions is configured to publish to GitHub Packages on every release.
+7. GitHub Actions is configured to publish to PaperMC's Hangar on every release.
+8. GitHub Actions is configured to add the built jar (with version in the filename) to the release.
+
 ## Outdated getting started (Maven instructions)
 Movecraft is hosted in [GitHub Packages](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry) as a maven repository.  Unfortunately, GitHub Packages does not yet allow anonymous access, and therefore you will need to setup your maven settings as per [these instructions](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry#authenticating-to-github-packages).  You will then want to add the following to your pom.xml's dependency and repository sections:
 ```xml
