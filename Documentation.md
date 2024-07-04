@@ -1,9 +1,21 @@
 # Getting started (Paper & Gradle)
 Once you have set up your plugin's Gradle build system per [Paper's instructions](https://docs.papermc.io/paper/dev/getting-started) you only need to add a few lines to your `build.gradle.kts`:
-1. In the `plugins` block add `id("io.github.0ffz.github-packages") version "1.2.1"`.  This plugin will allow us to authenticate to GitHub Packages automatically.
-2. In the `repositories` block add `maven { githubPackage("apdevteam/movecraft")(this) }`.  This line will use the above plugin to automatically authenticate and add our GitHub Packages Repository.
-3. In the `dependencies` block add `compileOnly("net.countercraft:movecraft:+")`.  This will depend on the 
-4. In your `plugin.yml`, make sure to have `depend: [ Movecraft ]` so that Paper knows to load Movecraft before your plugin.
+```kotlin
+plugins {
+    [...]
+    id("io.github.0ffz.github-packages") version "1.2.1" // This plugin will allow us to authenticate to GitHub Packages automatically.
+}
+
+repositories {
+    [...]
+    maven { githubPackage("apdevteam/movecraft")(this) } // This line will use the above plugin to automatically authenticate and add our GitHub Packages Repository.
+}
+
+dependencies {
+    [...]
+    compileOnly("net.countercraft:movecraft:+") // Automatically depend on the latest Movecraft
+}
+```
 
 #  Events
 | Event | Description | Cancellable |
