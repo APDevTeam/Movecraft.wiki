@@ -1,8 +1,8 @@
 # Version support
 | Minecraft Version | Movecraft Version | Support Stage |
 | ------------- | ------------- | ------------- |
-| 1.21 | [Latest Dev Build](https://github.com/APDevTeam/Movecraft/actions) | Active Development** |
-| 1.20.6 | [Latest Dev Build](https://github.com/APDevTeam/Movecraft/actions) | Maintenance |
+| 1.21 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development** |
+| 1.20.6 | [Latest Bea Release](https://github.com/APDevTeam/Movecraft/releases) | Maintenance |
 | 1.19.4 | [8.0.0 Beta 3](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-3) | Unsupported |
 | 1.18.2 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Maintenance  |
 | 1.17.1 | [8.0.0 Beta 1](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-1) | Unsupported |
