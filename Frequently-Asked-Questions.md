@@ -23,8 +23,6 @@
 
 *As always with Experimental Support, these are not to be used on a production server or anything you care about.
 
-**As always with Dev Builds, expect no support or missing functionality.
-
 # Movecraft 8 (or it's addons) won't load!
 If there is an error loading craft types stating that there is no valid tag, verify that the `file/movecraft-data.zip` datapack is loaded and enabled by running `/datapack list`.  If the datapack does not show up, restart the server and Movecraft should automatically save it.  Sometimes it takes a few times to get the datapack to load due to limitations in the Paper API.
 
