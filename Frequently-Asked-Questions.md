@@ -24,7 +24,9 @@
 *As always with Experimental Support, these are not to be used on a production server or anything you care about.
 
 # Movecraft 8 (or it's addons) won't load!
-If there is an error loading craft types stating that there is no valid tag, verify that the `file/movecraft-data.zip` datapack is loaded and enabled by running `/datapack list`.  If the datapack does not show up, restart the server and Movecraft should automatically save it.  Sometimes it takes a few times to get the datapack to load due to limitations in the Paper API.
+If there is an error loading craft types stating that there is no valid tag, verify that the `file/movecraft-data.zip` datapack is loaded and enabled by running `/datapack list`.
+- If the datapack does not show up, restart the server and Movecraft should automatically save it.  Sometimes it takes a few times to get the datapack to load due to limitations in the Paper API.
+- If the datapack does show up but the error persists, delete it and let Movecraft regenerate it.  Mojang probably changed the datapack format.
 
 # What tags are available?
 Vanilla Minecraft has a number of block tags by default, you can find them listed [here](https://minecraft.wiki/w/Tag#Blocks).
