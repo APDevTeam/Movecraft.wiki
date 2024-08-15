@@ -1,24 +1,24 @@
 # Version support
 | Minecraft Version | Movecraft Version | Support Stage |
 | ------------- | ------------- | ------------- |
-| 1.21 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Active Development |
-| 1.20.6 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Maintenance |
-| 1.19.4 | [8.0.0 Beta 3](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-3) | Unsupported |
-| 1.18.2 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | Maintenance |
-| 1.17.1 | [8.0.0 Beta 1](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-1) | Unsupported |
-| 1.16.5 | [8.0.0 Beta 2](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-2) | Unsupported |
-| 1.15.2 | [8.0.0 Alpha 6](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0-a.6) | Unsupported |
-| 1.14.4 | [8.0.0 Beta 1](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-1) | Unsupported |
-| 1.12.2 | [7.0.0](https://github.com/APDevTeam/Movecraft/releases/tag/7.0.0) | Unsupported |
-| 1.11.2 | [7.0.0](https://github.com/APDevTeam/Movecraft/releases/tag/7.0.0) | Unsupported |
-| 1.10.2 | [7.0.0](https://github.com/APDevTeam/Movecraft/releases/tag/7.0.0) | Unsupported |
-| 1.9.x | [5.0.0](https://dev.bukkit.org/projects/movecraft/files/944762) | Unsupported |
-| 1.8.x | [4.0.1](https://dev.bukkit.org/projects/movecraft/files/882670) | Unsupported |
-| 1.7.x | [4.0.1](https://dev.bukkit.org/projects/movecraft/files/873655) | Unsupported |
-| 1.6.x | [4.0.1](https://dev.bukkit.org/projects/movecraft/files/873655) | Unsupported |
-| 1.5.x | [3.1.26](https://dev.bukkit.org/projects/movecraft/files/699667) | Unsupported |
-| 1.2.5 | [0.8.6](https://dev.bukkit.org/projects/movecraft/files/594064) | Unsupported |
-| 1.0.0 | [0.7.3](https://dev.bukkit.org/projects/movecraft/files/553267) | Unsupported |
+| 1.21 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | :white_check_mark: Active Development |
+| 1.20.6 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | :orange_circle: Maintenance |
+| 1.19.4 | [8.0.0 Beta 3](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-3) | :x: Unsupported |
+| 1.18.2 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | :orange_circle: Maintenance |
+| 1.17.1 | [8.0.0 Beta 1](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-1) | :x: Unsupported |
+| 1.16.5 | [8.0.0 Beta 2](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-2) | :x: Unsupported |
+| 1.15.2 | [8.0.0 Alpha 6](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0-a.6) | :x: Unsupported |
+| 1.14.4 | [8.0.0 Beta 1](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-1) | :x: Unsupported |
+| 1.12.2 | [7.0.0](https://github.com/APDevTeam/Movecraft/releases/tag/7.0.0) | :x: Unsupported |
+| 1.11.2 | [7.0.0](https://github.com/APDevTeam/Movecraft/releases/tag/7.0.0) | :x: Unsupported |
+| 1.10.2 | [7.0.0](https://github.com/APDevTeam/Movecraft/releases/tag/7.0.0) | :x: Unsupported |
+| 1.9.x | [5.0.0](https://dev.bukkit.org/projects/movecraft/files/944762) | :x: Unsupported |
+| 1.8.x | [4.0.1](https://dev.bukkit.org/projects/movecraft/files/882670) | :x: Unsupported |
+| 1.7.x | [4.0.1](https://dev.bukkit.org/projects/movecraft/files/873655) | :x: Unsupported |
+| 1.6.x | [4.0.1](https://dev.bukkit.org/projects/movecraft/files/873655) | :x: Unsupported |
+| 1.5.x | [3.1.26](https://dev.bukkit.org/projects/movecraft/files/699667) | :x: Unsupported |
+| 1.2.5 | [0.8.6](https://dev.bukkit.org/projects/movecraft/files/594064) | :x: Unsupported |
+| 1.0.0 | [0.7.3](https://dev.bukkit.org/projects/movecraft/files/553267) | :x: Unsupported |
 
 
 *As always with Experimental Support, these are not to be used on a production server or anything you care about.
