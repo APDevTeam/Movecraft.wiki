@@ -4,7 +4,7 @@
 | 1.21.1 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | :white_check_mark: Active Development |
 | 1.20.6 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | :green_square: Maintenance |
 | 1.19.4 | [8.0.0 Beta 3](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-3) | :x: Unsupported |
-| 1.18.2 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | :red_square: Maintenance |
+| 1.18.2 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | :red_square: Life support |
 | 1.17.1 | [8.0.0 Beta 1](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-1) | :x: Unsupported |
 | 1.16.5 | [8.0.0 Beta 2](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-2) | :x: Unsupported |
 | 1.15.2 | [8.0.0 Alpha 6](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0-a.6) | :x: Unsupported |
