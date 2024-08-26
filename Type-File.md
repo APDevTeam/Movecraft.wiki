@@ -35,13 +35,14 @@ The CRAFT-files are files that define a craft type. the format is .craft and are
 | cruiseOnPilotVertMove | Integer | 0 | Vertical blocks to move when cruiseOnPilot is true | 
 | cruiseSkipBlocks | Integer | 0 | Determines how many blocks to "jump" while cruising. Increasing this in conjunction with decreasing cruiseSpeed may improve performance.  Does not affect the speed at which a craft moves. |
 | cruiseSpeed | Double |  | Overrides the default speed of the craft while cruising |
+| detectionblocks | Block ID List with percentile | None | Determines blocks required in a certain percentile range only when the craft is piloted | 
 | detectionMultiplier | Double | Modifies the base value for detection with contacts |
 | dynamicFlyBlock | Integer | 0 | See dynamic flyblock speed |
 | dynamicFlyBlockSpeedFactor | Double | 0.0 | See dynamic flyblock speed |
 | dynamicLagSpeedFactor | Double | 0.0 | See dynamic lag speed |
 | dynamicLagPowerFactor | Double | 0.0 | See dynamic lag speed |
 | explodeOnCrash | Float | 0.0 | If non-zero, causes an explosion when the craft collides with a solid object while sinking |
-| flyblocks | Block ID List with percentile | None | Determines blocks required in a certain percentile range to pilot the craft |
+| flyblocks | Block ID List with percentile | None | Determines blocks required in a certain percentile throughout the craft being piloted |
 | focusedExplosion | Boolean | false | Determines if an explosion based craft should have explosions occur distributed throughout the craft or only at the point of contact |
 | forbiddenBlocks | Block ID List | None | Determines the blocks that are forbidden on the craft |
 | forbiddenHoverOverBlocks | Block ID list | None | Determines the blocks a craft cannot hover over |
