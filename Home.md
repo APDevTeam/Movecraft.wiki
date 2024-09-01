@@ -18,6 +18,7 @@ The Movecraft Ecosystem now includes
 - **TBMC** General Contributions
 - **[mwkaicz](https://github.com/mwkaicz)** Previous Ticket Manager/Various feature additions
 - **[goodroach](https://github.com/goodroach)** Developer
+- **[Vaan1310](https://github.com/Intybyte/)** Developer
 
 ### History
 Movecraft was first created by Yogoda for hMod, Movecraft 3 was the first complete recode by AJCStriker, while 4-6 were by Loraxe42. Movecraft 7 is by cccm5, and is an almost complete rewrite of internal systems.
