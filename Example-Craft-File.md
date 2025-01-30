@@ -192,15 +192,6 @@ allowVerticalMovement: true
 # The craft will then continue to attempt to move forward until you right click the sign again.
 canCruise: false 
 
-# Not Required, defaults to true. 
-# If set to false, (canDirectControl: false) the pilot can not use Direct Control to pilot the craft. 
-# Direct Control is a method where, as opposed to using the pilot tool to control the craft, the pilot's player movements control the craft directly. 
-# When the player moves forward, the craft moves forward. 
-# When the player moves left, the craft moves left. 
-# To move up, right click with the pilot tool. 
-# To move down, hold down shift and right click with the pilot tool.
-canDirectControl: true 
-
 # Not Required, defaults to false. 
 # If set, (canHover: true) the craft can hover a certain distance above terrain.
 # Use this for a vehicle that should follow the contours of the landscape, for example a hovercraft or car.
