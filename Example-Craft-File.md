@@ -19,6 +19,20 @@ The {name}.craft template's define characteristics and capabilities of each move
 * Permission to use each ship is based on the {name}.craft files name, For example, if you have a craft named "Airship", you would need movecraft.Airship.pilot, movecraft.Airship.move, and movecraft.Airship.rotate in order to completely use it, Check the permissions section below.
 * Your .craft file must consist of at least the following fields in the basic example below.
 
+
+### Permissions
+
+Movecraft uses the following permissions:
+```yaml
+movecraft.<craft name>.pilot
+movecraft.<craft name>.move
+movecraft.<craft name>.rotate
+```
+
+For example, if you have a craft named "Airship", you would need movecraft.Airship.pilot, movecraft.Airship.move, and movecraft.Airship.rotate in order to completely use it.
+
+
+
 ### Basic Example
 **Filename**: _Airship.craft_
 
@@ -188,7 +202,6 @@ allowedBlocks:
     - "#walls"
     - "#heads"
     - "#anvil"
-    - "#terracotta"
     - "#concrete"
     - "#carpets"
     - "#shulker_boxes"
@@ -363,13 +376,3 @@ passthroughBlocks:
     - bubble_column
 
 ```
-### Permissions
-
-Movecraft uses the following permissions:
-```yaml
-movecraft.<craft name>.pilot
-movecraft.<craft name>.move
-movecraft.<craft name>.rotate
-```
-
-For example, if you have a craft named "Airship", you would need movecraft.Airship.pilot, movecraft.Airship.move, and movecraft.Airship.rotate in order to completely use it.
