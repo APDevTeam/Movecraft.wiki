@@ -35,15 +35,6 @@ maxSize: 1000000
 # The minimum size in blocks this craft type can be.
 minSize: 1
 
-# disabled due to deprecated
-tryNudge: false
-
-# DOES NOTHING???
-smokeOnSink: 1
-
-# DEPRACATED 
-canFly: true
-
 # true for planes, false for boats.
 blockedByWater: false
 
