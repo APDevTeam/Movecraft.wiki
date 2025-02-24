@@ -176,18 +176,103 @@ fuelTypes:
 
 # blocks you aren't allowed to hover over
 forbiddenHoverOverBlocks:
-    - kelp_plant
-    - seagrass
-    - kelp
-    - tall_seagrass
-    - bubble_column
+    - magma
 
 # This is a list of blocks, using their Block ID, you can make your craft out of.
 # If you have a block that isn't on the list, that block won't be part of your ship.
 # This could prevent your craft from being able to be piloted or possible being able to move, because it is blocking the ship.
 allowedBlocks:
+    - "#planks"
+    - "#logs"
+    - "#glass"
+    - "#beds"
     - "#wool"
+    - "#slabs"
+    - "#stairs"
+    - "#chests"
+    - "#signs"
+    - "#all_hanging_signs"
+    - "#doors"
+    - "#pressure_plates"
+    - "#buttons"
+    - "#fences"
+    - "#trapdoors"
+    - "#stone_bricks"
+    - "#fence_gates"
+    - "#walls"
+    - "#heads"
+    - "#anvil"
+    - "#terracotta"
+    - "#concrete"
+    - "#carpets"
+    - redstone_block
+    - copper_block
+    - gold_block
+    - emerald_block
+    - diamond_block
+    - lapis_block
+    - amethyst_block
+    - coal_block
+    - iron_block
+    - quartz_block
+    - chiseled_quartz_block
+    - slime_block
+    - honey_block
+    - obsidian
+    - observer
+    - mossy_cobblestone
+    - cobblestone
+    - dispenser
+    - sticky_piston
+    - piston
+    - bricks
+    - bookshelf
+    - chiseled_bookshelf
+    - torch
+    - fire
+    - redstone_wire
+    - ladder
+    - lever
+    - redstone_torch
+    - redstone_wall_torch
+    - clay
+    - glowstone
+    - cake
+    - repeater
+    - iron_bars
+    - nether_brick
+    - dragon_egg
+    - redstone_lamp
+    - ender_chest
     - tripwire_hook
+    - beacon
+    - flower_pot
+    - comparator
+    - daylight_detector
+    - hopper
+    - quartz_pillar
+    - smooth_quartz
+    - activator_rail
+    - dropper
+    - end_stone_bricks
+    - smooth_stone
+    - bell
+    - crafting_table
+    - furnace
+    - blast_furnace
+    - smoker
+    - enchanting_table
+    - brewing_stand
+    - cauldron
+    - cartography_table
+    - composter
+    - fletching_table
+    - grindstone
+    - lantern
+    - lectern
+    - loom
+    - smithing_table
+    - stonecutter
 
 # This is a list of blocks that if your ship is touching when you go to pilot a craft, will cause it to fail. 
 # You can add blocks to this list to use as "locks", for example a piston_head, piston_head can cause issues if not forbidden.
