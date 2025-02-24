@@ -217,8 +217,14 @@ allowedBlocks:
     - dragon_head
     - creeper_head
     - wither_skeleton_skull
+    - skeleton_wall_skull
+    - player_wall_head
+    - piglin_wall_head
+    - zombie_wall_head
+    - dragon_wall_head
+    - creeper_wall_head
+    - wither_skeleton_wall_skull
     - respawn_anchor
-    - scaffolding
     - beehive
     - bee_nest
     - decorated_pot
