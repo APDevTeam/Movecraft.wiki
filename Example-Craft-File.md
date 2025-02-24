@@ -188,6 +188,31 @@ allowedBlocks:
     - "#terracotta"
     - "#concrete"
     - "#carpets"
+    - "#shulker_boxes"
+    - "#candles"
+    - "#banners"
+    - crafter
+    - sculk_shrieker
+    - vault
+    - skeleton_skull
+    - player_head
+    - piglin_head
+    - zombie_head
+    - dragon_head
+    - creeper_head
+    - wither_skeleton_skull
+    - respawn_anchor
+    - scaffolding
+    - beehive
+    - bee_nest
+    - decorated_pot
+    - lodestone
+    - campfire
+    - soul_campfire
+    - conduit
+    - raw_gold_block
+    - raw_iron_block
+    - raw_copper_block
     - redstone_block
     - copper_block
     - gold_block
@@ -201,7 +226,12 @@ allowedBlocks:
     - chiseled_quartz_block
     - slime_block
     - honey_block
+    - shroomlight
+    - pearlescent_froglight
+    - verdant_froglight
+    - ochre_froglight
     - obsidian
+    - crying_obsidian
     - observer
     - mossy_cobblestone
     - cobblestone
@@ -212,12 +242,18 @@ allowedBlocks:
     - bookshelf
     - chiseled_bookshelf
     - torch
+    - wall_torch
+    - soul_torch
+    - soul_wall_torch
     - fire
     - redstone_wire
     - ladder
     - lever
     - redstone_torch
     - redstone_wall_torch
+    - lantern
+    - soul_lantern
+    - sea_lantern
     - clay
     - glowstone
     - cake
@@ -229,6 +265,7 @@ allowedBlocks:
     - ender_chest
     - tripwire_hook
     - beacon
+    - chain
     - flower_pot
     - comparator
     - daylight_detector
@@ -238,6 +275,7 @@ allowedBlocks:
     - activator_rail
     - dropper
     - end_stone_bricks
+    - end_rod
     - smooth_stone
     - bell
     - crafting_table
@@ -251,7 +289,6 @@ allowedBlocks:
     - composter
     - fletching_table
     - grindstone
-    - lantern
     - lectern
     - loom
     - smithing_table
@@ -321,6 +358,7 @@ passthroughBlocks:
     - kelp
     - tall_seagrass
     - bubble_column
+
 ```
 ### Permissions
 
