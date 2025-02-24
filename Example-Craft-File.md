@@ -156,10 +156,10 @@ canDirectControl: false
 allowVerticalTakeoffAndLanding: true
 
 # a factor for how much a crafts cruise speed is slowed by lag
-dynamicLagSpeedFactor: 025		
+dynamicLagSpeedFactor: 0.25		
 
 # a factor for how much a crafts cruise speed is slowed by lag
-dynamicLagPowerFactor: 0875
+dynamicLagPowerFactor: 0.875
 
 # This is a list of blocks, using their Block ID, you can make your craft out of.
 # If you have a block that isn't on the list, that block won't be part of your ship.
