@@ -39,16 +39,16 @@ minSize: 1
 blockedByWater: false
 
 # if you can use cruise command or cruise signs
-canCruise: false
+canCruise: true
 
-# prevent piloting craft below that y level
-maxHeightLimit: 144
+# prevent piloting craft above that y level
+maxHeightLimit: 200
 
 # false for something liek an elevator or space rocket?
-allowHorizontalMovement: false
+allowHorizontalMovement: true
 
 # false for something that should never leave the y level it was made on.
-allowVerticalMovement: false
+allowVerticalMovement: true
 
 # speed in blocks per second, to move when using pilot stick
 speed: 1.0
@@ -56,14 +56,14 @@ speed: 1.0
 # how much of the needed fly blocks can be missing to sink automatically
 sinkPercent: 99.0
 
-# prevent piloting craft below that y level
-minHeightLimit: 10
-
 # how much of the original blocks need to be missing to sink automatically
 overallSinkPercent: 60.0
 
+# prevent piloting craft below that y level
+minHeightLimit: 10
+
 # how fast the craft uses its fuel type (like coal)
-fuelBurnRate: 1.0
+fuelBurnRate: 0.01
 
 # if set to false, will rotate around helm sign, otherwise true takes the ships center.
 rotateAtMidpoint: true
@@ -78,13 +78,13 @@ cruiseSpeed: 12
 cruiseSkipBlocks: 4
 
 # be a boat, not an airplane, if no water, no move
-requireWaterContact: true
+requireWaterContact: false
 
 # ticks between each sink move
 sinkRateTicks: 60
 
 # prevent piloting craft above that y level above the ground?
-maxHeightAboveGround: 50
+maxHeightAboveGround: 100
 
 # range before "contact" message is given to other craft pilots
 detectionMultiplier: 10.0
@@ -99,7 +99,7 @@ halfSpeedUnderwater: true
 cruiseOnPilot: false
 
 # must be part another craft in order to create this craft.
-mustBeSubcraft: true
+mustBeSubcraft: false
 
 # prevent using remote rotate sign.
 blockRemoteRotate: true
@@ -108,16 +108,16 @@ blockRemoteRotate: true
 keepMovingOnSink: true
 
 # should the entire craft blow up in one explosion
-focusedExplosion: true
+focusedExplosion: false
 
 # number of blocks to skip per gravity drop move
-gravityDropDistance: 1
+gravityDropDistance: 0
 
 # to get all entities to move with, set only players to false, and move entities to true
-onlyMovePlayers: true
+onlyMovePlayers: false
 
 # to get no entities to move with, set both onlymoveplayers and move entities to false.
-moveEntities: false
+moveEntities: true
 
 # can hover a certain distance above terrain, will follow contours of ground
 canHover: false
@@ -135,13 +135,13 @@ hoverLimit: 0
 useGravity: false
 
 # when a piloted craft impacts another nonpassable block, it should explode with the given power
-collisionExplosion: 5.0
+collisionExplosion: 3.0
 
 # when a craft sinks, 5% chance to explode at the given power, per block that impacts a solid block
-explodeOnCrash: 10.0
+explodeOnCrash: 5.0
 
 # set this to the water level, will replace the ships area with water if block(s) are below that y level
-staticWaterLevel: -64
+staticWaterLevel: 62
 
 # allows static move signs, 1st line "Move:"or"Rmove:" 2nd line example "0,0,10"
 canStaticMove: false
