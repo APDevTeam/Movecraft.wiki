@@ -170,14 +170,6 @@ dynamicLagSpeedFactor: 025
 # a factor for how much a crafts cruise speed is slowed by lag
 dynamicLagPowerFactor: 0875
 
-# types of fuel that the ship will use if found inside a container block.
-fuelTypes:
-    - COAL_BLOCK: 2.0
-
-# blocks you aren't allowed to hover over
-forbiddenHoverOverBlocks:
-    - magma
-
 # This is a list of blocks, using their Block ID, you can make your craft out of.
 # If you have a block that isn't on the list, that block won't be part of your ship.
 # This could prevent your craft from being able to be piloted or possible being able to move, because it is blocking the ship.
@@ -274,18 +266,25 @@ allowedBlocks:
     - smithing_table
     - stonecutter
 
+# check these values on craft creation, but not checked after that time. Often used to limit useful blocks
+detectionblocks:
+    ["#minecraft:chests"]:
+        - 0.0
+        - 1.0
+    ["#minecraft:smelter"]:
+        - 0.0
+        - N200
+    "#wool":
+        - 50.0
+        - 100.0
+    furnace:
+        - 50.0
+        - 100.0
+
 # This is a list of blocks that if your ship is touching when you go to pilot a craft, will cause it to fail. 
 # You can add blocks to this list to use as "locks", for example a piston_head, piston_head can cause issues if not forbidden.
 forbiddenBlocks:
     - piston_head
-
-# blocks that the craft will move through, and will not be destroyed after passing through.
-passthroughBlocks:
-    - kelp_plant
-    - seagrass
-    - kelp
-    - tall_seagrass
-    - bubble_column
 
 # blocks use to enable fuel use, and ship movement.
 moveblocks:
@@ -316,20 +315,21 @@ harvesterBladeBlocks:
 harvestBlocks:	
     - "#flowers"
 
-# check these values on craft creation, but not checked after that time.
-detectionblocks:
-    ["#minecraft:chests"]:
-        - 0.0
-        - 1.0
-    ["#minecraft:smelter"]:
-        - 0.0
-        - N200
-    "#wool":
-        - 50.0
-        - 100.0
-    furnace:
-        - 50.0
-        - 100.0
+# types of fuel that the ship will use if found inside a container block.
+fuelTypes:
+    - COAL_BLOCK: 2.0
+
+# blocks you aren't allowed to hover over
+forbiddenHoverOverBlocks:
+    - magma
+
+# blocks that the craft will move through, and will not be destroyed after passing through.
+passthroughBlocks:
+    - kelp_plant
+    - seagrass
+    - kelp
+    - tall_seagrass
+    - bubble_column
 ```
 ### Permissions
 
