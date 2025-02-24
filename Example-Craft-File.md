@@ -163,7 +163,7 @@ canStaticMove: false
 # sets the max value a craft sign can attempt a staticmove.
 maxStaticMove: 0
 
-# allows using pistons to connect/disconnect portions of a craft
+# if a piston extends outside the bounding box oft he craft, this will increase the bounding box with the piston.
 mergePistonExtensions: true
 
 # leftclick with pilot stick to enable, allows using sneak, left/right clicking, and slots 4/6 to steer.
