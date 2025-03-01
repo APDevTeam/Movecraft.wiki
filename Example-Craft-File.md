@@ -34,7 +34,7 @@ For example, if you have a craft named "Airship", you would need movecraft.Airsh
 
 
 ### Basic Example
-**Filename**: _Airship.craft_
+**Filename**: _example.craft_
 
 **Location**: _plugins/movecraft/types_
 
