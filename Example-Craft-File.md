@@ -68,6 +68,7 @@ allowVerticalMovement: true
 speed: 1.0
 
 # how much of the needed fly blocks can be missing to sink automatically
+# A value >0 is needed for the moveblock related checks
 sinkPercent: 99.0
 
 # how much of the original blocks need to be missing to sink automatically
