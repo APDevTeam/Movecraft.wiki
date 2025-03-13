@@ -77,7 +77,7 @@ overallSinkPercent: 60.0
 # prevent piloting craft below that y level
 minHeightLimit: 10
 
-# how fast the craft uses its fuel type (like coal) don't exceed 64
+# how fast the craft uses its fuel type (like coal)
 fuelBurnRate: 0.01
 
 # if set to false, will rotate around helm sign, otherwise true takes the ships center.
