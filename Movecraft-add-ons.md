@@ -2,9 +2,9 @@ This page is a list of plugins that hook into the Movecraft API
 
 | Plugin | Author | Description | Open source | Download available |
 | --- | --- | --- | --- | --- |
+| Movecraft-Repair | APDevTeam | Repair addon for Movecraft which includes Repair | [Yes](https://github.com/APDevTeam/Movecraft-Repair) | [Yes](https://www.spigotmc.org/resources/movecraft-repair.89812/) |
 | Movecraft-Combat | TylerS1066 | Combat addon for Movecraft which includes, but not limited to, AA/Cannon directors, TNT/Torpedo/Firecharge tracking and anti-combat release | [Yes](https://github.com/TylerS1066/Movecraft-Combat) | [Yes](https://www.spigotmc.org/resources/movecraft-combat.81574/) |
 | Movecraft-WorldGuard | APDevTeam | WorldGuard integration with Movecraft | [Yes](https://github.com/APDevTeam/Movecraft-WorldGuard) | [Yes](https://www.spigotmc.org/resources/movecraft-worldguard.90428/) |
-| Movecraft-Repair | APDevTeam | Repair addon for Movecraft which includes Repair | [Yes](https://github.com/APDevTeam/Movecraft-Repair) | [Yes](https://www.spigotmc.org/resources/movecraft-repair.89812/) |
 | Movecraft-Warfare | APDevTeam | Warfare addon for Movecraft which includes Siege and Assault | [Yes](https://github.com/APDevTeam/Movecraft-Warfare) | [Yes](https://www.spigotmc.org/resources/movecraft-warfare.87359/) |
 | Movecraft-Cannons | APDevTeam | Cannons addon for Movecraft which includes support for the Cannons plugin | [Yes](https://github.com/TylerS1066/Movecraft-Cannons) | [Yes](https://www.spigotmc.org/resources/movecraft-cannons.86908/) |
 | Movecraft-Towny | APDevTeam | Towny integration with Movecraft | [Yes](https://github.com/TylerS1066/Movecraft-Towny) | [Yes](https://www.spigotmc.org/resources/movecraft-towny.90429/) |
