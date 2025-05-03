@@ -4,7 +4,7 @@ This page is a list of plugins that hook into the Movecraft API
 | --- | --- | --- | --- | --- |
 | Movecraft-Repair | APDevTeam | Repair addon for Movecraft which includes Repair | [Yes](https://github.com/APDevTeam/Movecraft-Repair) | [Yes](https://github.com/APDevTeam/Movecraft-Repair/releases) |
 | Movecraft-WorldGuard | APDevTeam | WorldGuard integration with Movecraft | [Yes](https://github.com/APDevTeam/Movecraft-WorldGuard) | [Yes](https://github.com/APDevTeam/Movecraft-WorldGuard/releases) |
-| Movecraft-Combat | APDevTeam | Combat addon for Movecraft which includes, but not limited to, AA/Cannon directors, TNT/Torpedo/Firecharge tracking and anti-combat release | [Yes](https://github.com/APDevTeam/Movecraft-Combat) | [Yes](https://github.com/APDevTeam/Movecraft-Combat/releases) |
+| Movecraft-Combat | APDevTeam | Combat addon for Movecraft which includes, directors, damage tracking and more! | [Yes](https://github.com/APDevTeam/Movecraft-Combat) | [Yes](https://github.com/APDevTeam/Movecraft-Combat/releases) |
 | Movecraft-Warfare | APDevTeam | Warfare addon for Movecraft which includes Siege and Assault | [Yes](https://github.com/APDevTeam/Movecraft-Warfare) | [Yes](https://github.com/APDevTeam/Movecraft-Warfare/releases) |
 | Beaming | APDevTeam | Become Spock with beaming to a crewbed! | [Yes](https://github.com/APDevTeam/Beaming) | [Yes](https://github.com/APDevTeam/Beaming/releases) |
 | Movecraft-Cannons | APDevTeam | Cannons addon for Movecraft which includes support for the Cannons plugin | [Yes](https://github.com/APDevTeam/Movecraft-Cannons) | [Yes](https://github.com/APDevTeam/Movecraft-Cannons/releases) |
