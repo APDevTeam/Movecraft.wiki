@@ -3,7 +3,7 @@ Once you have set up your plugin's Gradle build system per [Paper's instructions
 ```kotlin
 plugins {
     [...]
-    id("io.github.0ffz.github-packages") version "1.2.1" // This plugin will allow us to authenticate to GitHub Packages automatically.
+    id("io.github.apdevteam.github-packages") version "1.2.2" // This plugin will allow us to authenticate to GitHub Packages automatically.
 }
 
 repositories {
