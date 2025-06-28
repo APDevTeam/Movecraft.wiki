@@ -1,8 +1,12 @@
 # Version support
 | Minecraft Version | Movecraft Version | Support Stage |
 | ------------- | ------------- | ------------- |
-| 1.21.4 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | :white_check_mark: Active Development |
-| 1.20.6 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | :green_square: Maintenance |
+| 1.21.6 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :white_check_mark: Active Development |
+| 1.21.5 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :yellow_square: Maintenance |
+| 1.21.4 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | :yellow_square: Maintenance |
+| 1.21.3 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :yellow_square: Maintenance |
+| 1.21.1 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :yellow_square: Maintenance |
+| 1.20.6 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | :green_square: Full Support |
 | 1.19.4 | [8.0.0 Beta 3](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-3) | :x: Unsupported |
 | 1.18.2 | [8.0.0 Beta 5](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-5) | :x: Unsupported |
 | 1.17.1 | [8.0.0 Beta 1](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-1) | :x: Unsupported |
@@ -20,8 +24,7 @@
 | 1.2.5 | [0.8.6](https://dev.bukkit.org/projects/movecraft/files/594064) | :x: Unsupported |
 | 1.0.0 | [0.7.3](https://dev.bukkit.org/projects/movecraft/files/553267) | :x: Unsupported |
 
-
-*As always with Experimental Support, these are not to be used on a production server or anything you care about.
+*As always with Dev Builds, these are not to be used on a production server or anything you care about.
 
 # Movecraft 8 (or it's addons) won't load!
 If there is an error loading craft types stating that there is no valid tag, verify that the `file/movecraft-data.zip` datapack is loaded and enabled by running `/datapack list`.
