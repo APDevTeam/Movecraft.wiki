@@ -5,8 +5,10 @@ Our version support policy is to support the latest version and the preceding "M
 | 1.21.6 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :white_check_mark: Active Development |
 | 1.21.5 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :yellow_square: Maintenance |
 | 1.21.4 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | :yellow_square: Maintenance |
+| 1.21.3 | - | :x: Unsupported |
 | 1.21.1 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :yellow_square: Maintenance |
 | 1.20.6 | [Latest Beta Release](https://github.com/APDevTeam/Movecraft/releases) | :green_square: Full Support |
+| 1.20.4 | - | :x: Unsupported |
 | 1.19.4 | [8.0.0 Beta 3](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-3) | :x: Unsupported |
 | 1.18.2 | [8.0.0 Beta 5](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-5) | :x: Unsupported |
 | 1.17.1 | [8.0.0 Beta 1](https://github.com/APDevTeam/Movecraft/releases/tag/8.0.0_beta-1) | :x: Unsupported |
