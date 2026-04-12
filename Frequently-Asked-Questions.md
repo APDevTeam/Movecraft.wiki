@@ -2,7 +2,8 @@
 Our version support policy is to support the latest version and the preceding "Major Update", and maintain all "Game Drops" in-between. If there is a hotfix for a game drop, we will remove support for the initial game drop and only support the hotfix version. If a breaking issue arises with an in-between version, we will likely drop support rather than fix it. This revised support policy better reflects the realities of Mojang's and Server Owner's update schedules.
 | Minecraft Version | Movecraft Version | Support Stage |
 | ------------- | ------------- | ------------- |
-| 1.21.11 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :white_check_mark: Active Development |
+| 26.1.2 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :white_check_mark: Active Development |
+| 1.21.11 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :yellow_square: Maintenance |
 | 1.21.10 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :yellow_square: Maintenance |
 | 1.21.8 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :yellow_square: Maintenance |
 | 1.21.5 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :yellow_square: Maintenance |
