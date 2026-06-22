@@ -4,7 +4,7 @@ Our version support policy is to support the latest version and the preceding "M
 | ------------- | ------------- | ------------- |
 | 26.2 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :white_check_mark: Active Development |
 | 26.1.2 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :yellow_square: Maintenance |
-| 1.21.11 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :yellow_square: Maintenance |
+| 1.21.11 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :green_square: Full Support |
 | 1.21.10 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :yellow_square: Maintenance |
 | 1.21.8 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :yellow_square: Maintenance |
 | 1.21.5 | [Latest Dev Builds](https://github.com/APDevTeam/Movecraft/actions)* | :yellow_square: Maintenance |
